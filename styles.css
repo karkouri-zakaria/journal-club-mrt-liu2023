@@ -97,6 +97,12 @@
   letter-spacing: 0.01em;
   transition: all 0.18s ease;
   white-space: nowrap;
+  cursor: pointer;
+}
+
+.jc-step:hover:not(.active) {
+  background: var(--geo-teal-soft);
+  color: var(--geo-teal-dark);
 }
 
 .jc-step .jc-dot {
@@ -635,7 +641,7 @@
   margin-bottom: 5px;
 }
 
-/* Paper Screenshots */
+/* Paper Screenshots + Click-to-Zoom Lightbox */
 .paper-shot {
   display: block;
   margin: 0 auto;
@@ -643,6 +649,48 @@
   border-radius: 6px;
   box-shadow: 0 3px 12px rgba(15, 23, 42, 0.09);
   background: #FFFFFF;
+  cursor: zoom-in;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.paper-shot:hover {
+  transform: scale(1.015);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.16);
+}
+
+#jc-lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(14, 23, 38, 0.86);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  z-index: 9999;
+  padding: 28px;
+  cursor: zoom-out;
+  box-sizing: border-box;
+}
+
+#jc-lightbox.open {
+  display: flex;
+}
+
+#jc-lightbox img {
+  max-width: 92vw;
+  max-height: 84vh;
+  border-radius: 8px;
+  background: #FFFFFF;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  object-fit: contain;
+}
+
+#jc-lightbox-hint {
+  color: #CBD5E1;
+  font-family: var(--jc-font);
+  font-size: 13px;
+  letter-spacing: 0.02em;
 }
 
 .shot-cap {

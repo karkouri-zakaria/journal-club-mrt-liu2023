@@ -63,6 +63,8 @@ execute:
 </div>
 
 ::: {.notes}
+⏱️ 11:00–11:01 (1 min) | Cover & welcome.
+
 Welcome to GEOTEC Journal Club Session 02 (Dec 17, 2026, 11:00–12:15). Facilitator: Zakaria Karkouri; Note-taker: Carlos Granell.
 :::
 
@@ -80,6 +82,8 @@ Welcome to GEOTEC Journal Club Session 02 (Dec 17, 2026, 11:00–12:15). Facilit
 </div>
 
 ::: {.notes}
+⏱️ 11:01–11:01 (30 sec) | Introduce Liu et al. (2023).
+
 Introduce today's paper: Liu, Deliu, & Chakraborty (2023), *American Journal of Public Health*, 113(1), 60–69.
 :::
 
@@ -101,6 +105,8 @@ Introduce today's paper: Liu, Deliu, & Chakraborty (2023), *American Journal of 
 </div>
 
 ::: {.notes}
+⏱️ 11:01–11:02 (30 sec) | Playful framing before Quiz N° 1.
+
 Playful icebreaker before the 30-second challenge!
 :::
 
@@ -192,6 +198,8 @@ Look for the following statement in the paper you have 67 sec.
 </script>
 
 ::: {.notes}
+⏱️ 11:02–11:03 (67 sec) | Click Start for the 67-second countdown.
+
 Click Start to run the live 67-second countdown! Let people scramble through the PDF before revealing "Just kidding!".
 :::
 
@@ -211,6 +219,8 @@ Click Start to run the live 67-second countdown! Let people scramble through the
 </div>
 
 ::: {.notes}
+⏱️ 11:03–11:04 (30 sec) | Quick laugh, then transition to Agenda.
+
 Punchline — now move cleanly into the real Session 02 agenda and evidence-backed discussion.
 :::
 
@@ -253,6 +263,8 @@ Microrandomized Trials: Developing Just-in-Time Adaptive Interventions for Bette
 </div>
 
 ::: {.notes}
+⏱️ 11:04–11:05 (1 min) | Overview of the 3 sections (click any step in the top bar to jump if needed).
+
 Overview of the session metadata and the three GEOTEC Journal Club guiding sections. Every single claim ahead is backed by a direct screenshot from the paper.
 :::
 
@@ -279,6 +291,8 @@ Overview of the session metadata and the three GEOTEC Journal Club guiding secti
 :::
 
 ::: {.notes}
+⏱️ 11:05–11:07 (2 min) | Primer 1/4: 3-column AJPH Analytic Essay format & audience.
+
 Explain why the 3-column layout matters for our critique: AJPH Analytic Essays are intentionally concise, equation-free, and aimed at applied public & mental health researchers — which explains both why the high-level intuition is approachable and why some statistical details got compressed.
 :::
 
@@ -305,6 +319,8 @@ Explain why the 3-column layout matters for our critique: AJPH Analytic Essays a
 :::
 
 ::: {.notes}
+⏱️ 11:07–11:09 (2 min) | Primer 2/4: Shared JITAI / MRT / Classical vs. Adaptive vocabulary.
+
 Shared vocabulary refresher backed directly by Box 1 (p. 61) and the classical vs. outcome-adaptive split on p. 64.
 :::
 
@@ -320,6 +336,8 @@ Shared vocabulary refresher backed directly by Box 1 (p. 61) and the classical v
 <div class="shot-cap">Figure 1 (p. 62): Full StayWell at Home MRT schematic.</div>
 
 ::: {.notes}
+⏱️ 11:09–11:10 (1.5 min) | Primer 3/4: StayWell at Home overview (click figure to zoom if needed).
+
 Give Figure 1 full-slide visibility so everyone can actually read every box clearly before we critique it!
 :::
 
@@ -335,6 +353,8 @@ Give Figure 1 full-slide visibility so everyone can actually read every box clea
 <div class="shot-cap">Figure 2 (p. 63): Full DIAMANTE MRT schematic.</div>
 
 ::: {.notes}
+⏱️ 11:10–11:12 (1.5 min) | Primer 4/4: DIAMANTE overview (click figure to zoom if needed).
+
 Give Figure 2 full-slide visibility so the macro 3-arm RCT + embedded MRT structure is immediately clear.
 :::
 
@@ -349,6 +369,8 @@ Give Figure 2 full-slide visibility so the macro 3-arm RCT + embedded MRT struct
 </div>
 
 ::: {.notes}
+⏱️ 11:12–11:13 [Quick check · 1 min] | Ask the room before advancing.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -380,6 +402,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:13–11:14 (1 min) | Findings: Question & why it matters.
+
 Clear framing of the research question and motivation, verified directly against p. 60.
 :::
 
@@ -394,6 +418,8 @@ Clear framing of the research question and motivation, verified directly against
 </div>
 
 ::: {.notes}
+⏱️ 11:14–11:15 [Quick check · 1 min] | Ask: is this new methods or pedagogical framing?
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -423,6 +449,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:15–11:16 (1 min) | Findings: Pedagogical framing + Box 2 catalog.
+
 Both claims on this slide have direct proof: the foundational literature dates (Refs 4–6 on p. 68) and the practical Box 2 software table (p. 66).
 :::
 
@@ -437,6 +465,8 @@ Both claims on this slide have direct proof: the foundational literature dates (
 </div>
 
 ::: {.notes}
+⏱️ 11:16–11:18 [Discussion · 2 min] | Ask what the room thought about using two unfinished protocols.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -472,6 +502,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:18–11:19 (1 min) | Findings: Unfinished protocols, author circle, narrative essay scope.
+
 This splits the old dense Data & Methods slide cleanly into TWO focused slides! Every claim about ongoing protocols, author overlap, and narrative essay format is proven right here.
 :::
 
@@ -486,6 +518,8 @@ This splits the old dense Data & Methods slide cleanly into TWO focused slides! 
 </div>
 
 ::: {.notes}
+⏱️ 11:19–11:21 [Discussion · 2 min] | Ask what hidden assumptions jumped out.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -531,6 +565,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:21–11:23 (2 min) | Findings: Daily SMS timing assumption + real-world live RL headaches.
+
 Second half of the old Slide 9/17 — now crystal clear! Every single statistical method and every hidden assumption has its own legible screenshot.
 :::
 
@@ -545,6 +581,8 @@ Second half of the old Slide 9/17 — now crystal clear! Every single statistica
 </div>
 
 ::: {.notes}
+⏱️ 11:23–11:26 [DEEP DISCUSSION · 3 min] | Anchor question! Ask whether cited evidence supports the equity claims.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -585,6 +623,8 @@ The conceptual case for MRTs is well supported, <strong>but the public-health ef
 :::
 
 ::: {.notes}
+⏱️ 11:26–11:28 (2 min) | Findings: StayWell pre–post (Ref. 11) & DIAMANTE university students pilot (Ref. 28) — click to zoom!
+
 Both effectiveness claims side by side with their actual reference entries on p. 68 — undeniable visual evidence.
 :::
 
@@ -599,6 +639,8 @@ Both effectiveness claims side by side with their actual reference entries on p.
 </div>
 
 ::: {.notes}
+⏱️ 11:28–11:29 [Quick check · 1 min] | Quick pulse on reproducibility.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -630,6 +672,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:29–11:30 (1 min) | Findings: No scripts/data, strong Box 2 toolbox (click Box 2 to zoom).
+
 Gives Box 2 full room so colleagues can see the exact Shiny apps, GitHub repos, and R/SAS/Stata packages.
 :::
 
@@ -644,6 +688,8 @@ Gives Box 2 full room so colleagues can see the exact Shiny apps, GitHub repos, 
 </div>
 
 ::: {.notes}
+⏱️ 11:30–11:32 [DEEP DISCUSSION · 2–3 min] | Anchor question for GEOTEC / SyMptOMS team!
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -680,6 +726,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:32–11:34 (2 min) | Findings: HeartSteps I alternative + reusable 4 MRT questions & Box 2.
+
 Connects the critique directly to actionable tools for GEOTEC / SyMptOMS!
 :::
 
@@ -694,6 +742,8 @@ Connects the critique directly to actionable tools for GEOTEC / SyMptOMS!
 </div>
 
 ::: {.notes}
+⏱️ 11:34–11:36 [Discussion · 2 min] | Ask about sensors vs. daily SMS and availability.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -733,6 +783,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:36–11:38 (2 min) | Findings: p. 60 sensors, 2-sentence availability, no 'no-message' arm in StayWell.
+
 All three Context & Timing points have dedicated visual proof straight from pp. 60, 62, and 63.
 :::
 
@@ -747,6 +799,8 @@ All three Context & Timing points have dedicated visual proof straight from pp. 
 </div>
 
 ::: {.notes}
+⏱️ 11:38–11:39 [Quick check · 1 min] | Quick check on proximal outcomes & causal modeling.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -785,6 +839,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:39–11:41 (2 min) | Findings: Mediators vs. short-term measures; why GEE/mixed models fail → WCLS.
+
 A fair, balanced credit slide — showing the exact passages where the paper nails proximal outcome types and causal motivation.
 :::
 
@@ -799,6 +855,8 @@ A fair, balanced credit slide — showing the exact passages where the paper nai
 </div>
 
 ::: {.notes}
+⏱️ 11:41–11:44 [DEEP DISCUSSION · 3 min] | Anchor question! Are adaptive RL trials actually 'more ethical'?
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -834,6 +892,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:44–11:46 (2 min) | Findings: p. 64 internal contradiction + missing adaptive sample sizes in Box 2.
+
 Now every single claim on Trade-offs has big, crisp screenshots — including the missing adaptive sample size in Box 2!
 :::
 
@@ -848,6 +908,8 @@ Now every single claim on Trade-offs has big, crisp screenshots — including th
 </div>
 
 ::: {.notes}
+⏱️ 11:46–11:48 [Discussion · 2 min] | Ask how the room handles multiple moderators & missingness.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -882,6 +944,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:48–11:50 (2 min) | Findings: 'Inconvenient and burdensome' understatement + missing denominators & live RL.
+
 Giving Missingness & Burden its own slide makes both p. 67 excerpts large and unmistakably legible!
 :::
 
@@ -896,6 +960,8 @@ Giving Missingness & Burden its own slide makes both p. 67 excerpts large and un
 </div>
 
 ::: {.notes}
+⏱️ 11:50–11:52 [DEEP DISCUSSION · 2–3 min] | Anchor question! Could high-tech JITAIs widen disparities?
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -931,6 +997,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:52–11:54 (2 min) | Findings: 'Plausible substitute', digital-divide silence, student-to-clinical gap.
+
 All three equity & transferability points backed by direct screenshots from pp. 61, 65, and 68.
 :::
 
@@ -945,6 +1013,8 @@ All three equity & transferability points backed by direct screenshots from pp. 
 </div>
 
 ::: {.notes}
+⏱️ 11:54–11:55 [Quick check · 1 min] | Quick reaction to abstract/intro repetition.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -983,6 +1053,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:55–11:56 (1 min) | Findings: Buzzwords + 3× repeated JITAI definition.
+
 Visual proof of all three consecutive JITAI definitions across pp. 60–61 plus the "novel" / "cutting-edge" framing.
 :::
 
@@ -997,6 +1069,8 @@ Visual proof of all three consecutive JITAI definitions across pp. 60–61 plus 
 </div>
 
 ::: {.notes}
+⏱️ 11:56–11:58 [Discussion · 2 min] | Ask which technical terms felt unclear on first read.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -1011,7 +1085,7 @@ Open floor question — let participants share their answers before advancing to
 <ul class="clean-list">
 <li>High-level intuition is strong, <strong>but key terms go undefined</strong>:
   <ul style="margin-top: 6px;">
-  <li><strong>"Causal excursion effect"</strong> appears <strong>7 times</strong> (Box 2 + p. 67) with <strong>zero definition</strong>.</li>
+  <li><strong>"Causal excursion effect"</strong> appears <strong>6 times</strong> in Box 2 &amp; p. 67 (plus Ref. 37) with <strong>zero definition</strong>.</li>
   <li><strong>"Contextual multiarmed bandits"</strong> (p. 66) is dropped without plain-English explanation.</li>
   </ul>
 </li>
@@ -1030,6 +1104,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 11:58–11:59 (1.5 min) | Findings: Undefined 'causal excursion' (6× in Box 2 & p. 67), bandits, GEE whiplash.
+
 Everything in Methods Clarity is visually verified on pp. 66–67 without shrinking a single word.
 :::
 
@@ -1044,6 +1120,8 @@ Everything in Methods Clarity is visually verified on pp. 66–67 without shrink
 </div>
 
 ::: {.notes}
+⏱️ 11:59–12:00 [Quick check · 1 min] | Ask if anyone caught text vs. Box 1 / Fig. 1 clashes.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -1077,6 +1155,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 12:00–12:01 (1.5 min) | Findings: Box 1 diseases-as-outcomes & 3h vs. End-of-day (click to zoom!).
+
 Splitting the 4 visual mismatches across 2 slides keeps Box 1, p. 61 text, and Figure 1 completely legible!
 :::
 
@@ -1091,6 +1171,8 @@ Splitting the 4 visual mismatches across 2 slides keeps Box 1, p. 61 text, and F
 </div>
 
 ::: {.notes}
+⏱️ 12:01–12:02 [Quick check · 1 min] | Ask if anyone spotted the Fig. 2 or Box 2 clashes.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -1124,6 +1206,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 12:02–12:03 (1.5 min) | Findings: Fig. 2 'static' vs. uniform; p. 65 unpublished vs. Box 2 Qian et al.
+
 Second pair of visual mismatches — both crystal clear and immediately verifiable on screen.
 :::
 
@@ -1138,6 +1222,8 @@ Second pair of visual mismatches — both crystal clear and immediately verifiab
 </div>
 
 ::: {.notes}
+⏱️ 12:03–12:04 [Quick check · 1 min] | Quick pulse on honesty about limitations.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -1172,6 +1258,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 12:04–12:05 (1.5 min) | Findings: Candid on open gaps, yet Section 7.2 names zero challenges.
+
 Shows both sides fairly: candid on ordinal/count/variable-selection/missingness gaps, yet Section 7.2 contains zero actual challenges.
 :::
 
@@ -1186,6 +1274,8 @@ Shows both sides fairly: candid on ordinal/count/variable-selection/missingness 
 </div>
 
 ::: {.notes}
+⏱️ 12:05–12:08 [DEEP DISCUSSION · 3 min] | Final anchor question! Collect group takeaways for our own papers.
+
 Open floor question — let participants share their answers before advancing to the findings on the next slide.
 :::
 
@@ -1228,6 +1318,8 @@ Open floor question — let participants share their answers before advancing to
 :::
 
 ::: {.notes}
+⏱️ 12:08–12:10 (2 min) | Findings: Concrete Borrow vs. Avoid checklist.
+
 Final actionable takeaways for our GEOTEC manuscripts and peer reviews!
 :::
 
@@ -1251,6 +1343,8 @@ Final actionable takeaways for our GEOTEC manuscripts and peer reviews!
 </div>
 
 ::: {.notes}
+⏱️ 12:10–12:11 (1 min) | Callback! Pause to see if anyone raises a hand.
+
 Callback to the opening 30-second challenge! Pause for a few seconds to see if anyone raises their hand.
 :::
 
@@ -1263,6 +1357,8 @@ Callback to the opening 30-second challenge! Pause for a few seconds to see if a
 </div>
 
 ::: {.notes}
+⏱️ 12:11–12:12 (30 sec) | Dramatic beat before the final reveal.
+
 Dramatic pause before the final punchline!
 :::
 
@@ -1305,6 +1401,18 @@ Dramatic pause before the final punchline!
     { key: "block3", label: "3. Writing Style" }
   ];
 
+  function jumpToPart(partKey) {
+    if (typeof Reveal === "undefined") return;
+    const slides = Reveal.getSlides();
+    for (let i = 0; i < slides.length; i++) {
+      if (slides[i].getAttribute("data-part") === partKey) {
+        const idx = Reveal.getIndices(slides[i]);
+        Reveal.slide(idx.h, idx.v || 0);
+        return;
+      }
+    }
+  }
+
   function buildNav() {
     let nav = document.getElementById("jc-part-nav");
     if (nav) return nav;
@@ -1312,8 +1420,12 @@ Dramatic pause before the final punchline!
     nav.id = "jc-part-nav";
     nav.innerHTML = PARTS.map(function (p, idx) {
       const sep = idx > 0 ? '<span class="jc-sep">›</span>' : "";
-      return sep + '<span class="jc-step" data-step="' + p.key + '"><span class="jc-dot"></span>' + p.label + "</span>";
+      return sep + '<span class="jc-step" data-step="' + p.key + '" title="Jump to ' + p.label + '"><span class="jc-dot"></span>' + p.label + "</span>";
     }).join("");
+    nav.addEventListener("click", function (e) {
+      const step = e.target.closest(".jc-step");
+      if (step) jumpToPart(step.getAttribute("data-step"));
+    });
     document.body.appendChild(nav);
     return nav;
   }
@@ -1333,7 +1445,39 @@ Dramatic pause before the final punchline!
     });
   }
 
+  function buildLightbox() {
+    let lb = document.getElementById("jc-lightbox");
+    if (lb) return lb;
+    lb = document.createElement("div");
+    lb.id = "jc-lightbox";
+    lb.innerHTML = '<img id="jc-lightbox-img" alt="Zoomed paper excerpt"><div id="jc-lightbox-hint">Click anywhere or press Esc to close</div>';
+    lb.addEventListener("click", function () {
+      lb.classList.remove("open");
+    });
+    document.body.appendChild(lb);
+
+    document.addEventListener("click", function (e) {
+      const shot = e.target.closest("img.paper-shot");
+      if (!shot) return;
+      const src = shot.currentSrc || shot.getAttribute("src") || shot.getAttribute("data-src");
+      if (!src) return;
+      document.getElementById("jc-lightbox-img").src = src;
+      lb.classList.add("open");
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && lb.classList.contains("open")) {
+        lb.classList.remove("open");
+        e.preventDefault();
+        e.stopImmediatePropagation();
+      }
+    }, true);
+
+    return lb;
+  }
+
   function init() {
+    buildLightbox();
     if (typeof Reveal !== "undefined") {
       Reveal.on("ready", function (e) { updateNav(e.currentSlide); });
       Reveal.on("slidechanged", function (e) { updateNav(e.currentSlide); });
@@ -1352,5 +1496,7 @@ Dramatic pause before the final punchline!
 </script>
 
 ::: {.notes}
+⏱️ 12:12–12:15 (3 min) | Punchline, wrap-up & final open comments before 12:15 close.
+
 Final punchline & wrap-up! Open the floor for any last comments or questions.
 :::
