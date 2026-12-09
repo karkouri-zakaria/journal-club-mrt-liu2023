@@ -1278,7 +1278,7 @@ Dramatic pause before the final punchline!
 <div>
 <div class="session-pill">SESSION 02 · GEOTEC JOURNAL CLUB</div>
 <div class="closing-lead">There’s no such sentence at all.</div>
-<div class="closing-thanks">Thank you. 😅</div>
+<div class="closing-thanks">Thank you.</div>
 <div class="cover-bar"></div>
 
 <div class="info-card-light">
