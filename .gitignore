@@ -1,0 +1,8 @@
+# Keep raw source PDFs, full-page scans, and duplicate local HTML out of Git
+*.pdf
+assets/*.pdf
+Images/
+journal-club-mrt-liu2023.html
+.quarto/
+*_files/
+.DS_Store

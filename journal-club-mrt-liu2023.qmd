@@ -1,0 +1,1356 @@
+---
+title: "GEOTEC Journal Club · Session 02"
+subtitle: "Liu, Deliu, & Chakraborty (AJPH, 2023)"
+format:
+  revealjs:
+    theme: simple
+    css: styles.css
+    width: 1280
+    height: 720
+    margin: 0.04
+    center: false
+    auto-stretch: false
+    transition: fade
+    transition-speed: fast
+    slide-number: c/t
+    progress: true
+    controls: true
+    hash: true
+    embed-resources: true
+    footer: "GEOTEC Journal Club · Session 02 · Liu et al. (AJPH, 2023; 113:60–69)"
+    title-slide-attributes:
+      data-visibility: hidden
+execute:
+  echo: false
+---
+
+## {.geotec-cover data-state="hide-chrome"}
+
+<div class="cover-shell">
+<div><span class="session-pill">SESSION 02</span></div>
+<div class="cover-kicker">GEOTEC</div>
+<div class="cover-title">Journal Club</div>
+<div class="cover-paper-sub">Microrandomized Trials: Developing Just-in-Time Adaptive Interventions for Better Public Health — <strong>Liu, Deliu, &amp; Chakraborty (AJPH, 2023)</strong></div>
+<div class="cover-bar"></div>
+
+<div class="cover-cards-row">
+<div class="info-card-light">
+<svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+<line x1="16" y1="2" x2="16" y2="6"></line>
+<line x1="8" y1="2" x2="8" y2="6"></line>
+<line x1="3" y1="10" x2="21" y2="10"></line>
+</svg>
+<div>
+<div class="info-label">Date and time</div>
+<div class="info-value">December 17, 2026, 11:00–12:15</div>
+</div>
+</div>
+
+<div class="info-card-light">
+<svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+<circle cx="9" cy="7" r="4"></circle>
+<path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+<path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+</svg>
+<div>
+<div class="info-value">Facilitator: Zakaria Karkouri</div>
+<div class="info-sub">Note-taker: Carlos Granell</div>
+</div>
+</div>
+</div>
+</div>
+
+::: {.notes}
+Welcome to GEOTEC Journal Club Session 02 (Dec 17, 2026, 11:00–12:15). Facilitator: Zakaria Karkouri; Note-taker: Carlos Granell.
+:::
+
+---
+
+## {.opener-clean data-state="hide-chrome"}
+
+<div class="opener-willsmith">
+<div style="text-align: center;">
+  <img src="assets/meme_willsmith.png" style="max-height: 460px; margin-top: 120px;" alt="Presenting today's paper">
+</div>
+<div>
+  <img src="assets/paper_page1.jpg" class="paper-frame" alt="Liu et al. 2023 page 1">
+</div>
+</div>
+
+::: {.notes}
+Introduce today's paper: Liu, Deliu, & Chakraborty (2023), *American Journal of Public Health*, 113(1), 60–69.
+:::
+
+---
+
+## {.opener-clean data-state="hide-chrome"}
+
+<div class="opener-kid">
+<div style="text-align: center; align-self: end;">
+<img src="assets/meme_skeptical_kid.png" style="max-height: 480px; display: block; margin: 0 auto; border-radius: 12px;" alt="Skeptical kid">
+</div>
+<div>
+<div class="session-pill">SESSION 02 · OBJECTIVE</div>
+<div class="funny-card">
+<div class="objective-text" style="font-size: 1.32em; font-weight: 600;">The objective of today’s session is to determine whether you have read the paper carefully or not?</div>
+</div>
+<div class="cover-bar" style="margin-top: 22px; margin-bottom: 0;"></div>
+</div>
+</div>
+
+::: {.notes}
+Playful icebreaker before the 30-second challenge!
+:::
+
+---
+
+## {.opener-clean data-state="hide-chrome"}
+
+<div class="challenge-wrap">
+<div style="margin-bottom: 10px;"><span class="session-pill" style="margin-bottom: 0; font-size: 0.72em;">Quiz N° 1</span></div>
+<div class="challenge-prompt">
+Look for the following statement in the paper you have 67 sec.
+</div>
+
+<div class="challenge-quote">
+  “Few conventional MRTs utilize online reinforcement learning for the purpose of updating randomization probabilities.”
+</div>
+
+<div class="challenge-row">
+<div class="timer-box">
+<div class="timer-tabs">
+<span class="timer-tab-active">✓ Timer</span>
+<span class="timer-tab-muted">Stopwatch</span>
+</div>
+<div id="jc-timer-display" class="timer-display">67</div>
+<div class="timer-chips">
+<button class="timer-chip" onclick="jcAddTime(30)">+30s</button>
+<button class="timer-chip" onclick="jcResetTimer()">Reset</button>
+</div>
+<button id="jc-timer-btn" class="timer-play-btn" onclick="jcToggleTimer()">▶ Start</button>
+</div>
+
+<img src="assets/meme_pokerface.png" style="width: 240px; height: 240px; object-fit: contain;" alt="Waiting face">
+</div>
+</div>
+
+<script>
+(function () {
+  const INITIAL_SECONDS = 67;
+  let seconds = INITIAL_SECONDS;
+  let intervalId = null;
+
+  function render() {
+    const el = document.getElementById("jc-timer-display");
+    if (!el) return;
+    el.textContent = String(seconds);
+    el.style.color = seconds === 0 ? "#F87171" : "#E8EAED";
+  }
+
+  window.jcToggleTimer = function () {
+    const btn = document.getElementById("jc-timer-btn");
+    if (intervalId) {
+      clearInterval(intervalId);
+      intervalId = null;
+      btn.textContent = "▶ Start";
+      return;
+    }
+    if (seconds <= 0) {
+      seconds = INITIAL_SECONDS;
+      render();
+    }
+    btn.textContent = "⏸ Pause";
+    intervalId = setInterval(function () {
+      seconds = Math.max(0, seconds - 1);
+      render();
+      if (seconds === 0) {
+        clearInterval(intervalId);
+        intervalId = null;
+        btn.textContent = "▶ Restart";
+      }
+    }, 1000);
+  };
+
+  window.jcAddTime = function (delta) {
+    seconds += delta;
+    render();
+  };
+
+  window.jcResetTimer = function () {
+    if (intervalId) {
+      clearInterval(intervalId);
+      intervalId = null;
+    }
+    seconds = INITIAL_SECONDS;
+    const btn = document.getElementById("jc-timer-btn");
+    if (btn) btn.textContent = "▶ Start";
+    render();
+  };
+})();
+</script>
+
+::: {.notes}
+Click Start to run the live 67-second countdown! Let people scramble through the PDF before revealing "Just kidding!".
+:::
+
+---
+
+## {.opener-clean data-state="hide-chrome"}
+
+<div class="opener-jk">
+<div style="padding-left: 24px;">
+<div class="session-pill">SESSION 02 · WARM-UP</div>
+<div class="jk-text" style="text-align: left; font-size: 2.65em; margin-bottom: 18px;">Just kidding!</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+<div style="text-align: center;">
+<img src="assets/meme_risitas.png" style="height: 360px; border-radius: 12px;" alt="Laughing">
+</div>
+</div>
+
+::: {.notes}
+Punchline — now move cleanly into the real Session 02 agenda and evidence-backed discussion.
+:::
+
+---
+
+## Session 02 · Liu et al. (2023) <span class="section-pill">Agenda</span> {data-part="agenda"}
+
+<div class="block-card">
+<p style="font-size: 0.94em; font-weight: 700; color: var(--geo-dark); margin-bottom: 6px;">
+Microrandomized Trials: Developing Just-in-Time Adaptive Interventions for Better Public Health
+</p>
+<p style="font-size: 0.78em; color: var(--geo-muted);">
+<strong>Paper:</strong> Liu, X., Deliu, N., &amp; Chakraborty, B. (2023). <em>American Journal of Public Health</em>, 113(1), 60–69.<br>
+<strong>Session:</strong> 02 &nbsp;|&nbsp; <strong>Date:</strong> December 17, 2026 (11:00–12:15) &nbsp;|&nbsp; <strong>Facilitator:</strong> Zakaria Karkouri &nbsp;|&nbsp; <strong>Note-taker:</strong> Carlos Granell
+</p>
+</div>
+
+<p style="font-size: 0.86em; margin: 14px 0 6px 0;">
+<strong>Agenda:</strong> Walk through the GEOTEC Journal Club guiding questions across three sections:
+</p>
+
+<div class="agenda-grid">
+<div class="agenda-card">
+  <div class="agenda-num">Section 1</div>
+  <div class="agenda-title">Scientific Contribution</div>
+  <div class="agenda-desc">Question &amp; novelty, case-study data &amp; review scope, methods &amp; hidden assumptions, evidence vs. conclusions, reproducibility, and GEOTEC / SyMptOMS use.</div>
+</div>
+
+<div class="agenda-card">
+  <div class="agenda-num">Section 2</div>
+  <div class="agenda-title">mHealth / JITAI / MRT Checks</div>
+  <div class="agenda-desc">Context, sensors &amp; availability, outcomes &amp; causality, classical vs. adaptive trade-offs, missingness &amp; burden, and equity &amp; generalisation.</div>
+</div>
+
+<div class="agenda-card">
+  <div class="agenda-num">Section 3</div>
+  <div class="agenda-title">Writing Style</div>
+  <div class="agenda-desc">Framing &amp; repetition, methods clarity &amp; jargon, visual mismatches, honesty on limitations, and what to borrow vs. avoid.</div>
+</div>
+</div>
+
+::: {.notes}
+Overview of the session metadata and the three GEOTEC Journal Club guiding sections. Every single claim ahead is backed by a direct screenshot from the paper.
+:::
+
+---
+
+## Quick Primer (1/4) — Paper Format, Journal & Audience <span class="section-pill">Primer</span> {data-part="primer"}
+
+::: {.columns}
+::: {.column width="54%"}
+<div class="block-card">
+<h3>Why is this paper laid out in 3 columns?</h3>
+<ul class="clean-list">
+<li><strong>3-column journal layout:</strong> Short, scannable columns paired with zero equations, two boxed summaries (Boxes 1–2), and two flow schematics (Figures 1–2) make it read more like an accessible brief than a dense math article.</li>
+<li><strong>Nature of the paper:</strong> Published as a peer-reviewed <strong>Analytic Essay</strong> (p. 60 footer) within an <em>AJPH</em> themed series — meant to introduce and translate a method, not report new empirical trial results.</li>
+<li><strong>Journal &amp; target audience:</strong> Published in the <em>American Journal of Public Health (AJPH)</em> targeting <strong>applied public &amp; mental health readers</strong> (both main case studies address depression/anxiety, pp. 61–62) who are unfamiliar with MRT concepts and statistical analysis (p. 60).</li>
+</ul>
+</div>
+:::
+
+::: {.column width="46%"}
+![](assets/shot_p60_3col_format.png){.paper-shot style="max-height: 500px;"}
+<div class="shot-cap">p. 60: <em>AJPH</em> header, 3-column essay layout, and "Analytic Essay" classification.</div>
+:::
+:::
+
+::: {.notes}
+Explain why the 3-column layout matters for our critique: AJPH Analytic Essays are intentionally concise, equation-free, and aimed at applied public & mental health researchers — which explains both why the high-level intuition is approachable and why some statistical details got compressed.
+:::
+
+---
+
+## Quick Primer (2/4) — JITAI, MRT & Adaptive Variants <span class="section-pill">Primer</span> {data-part="primer"}
+
+::: {.columns}
+::: {.column width="46%"}
+<ul class="clean-list">
+<li><strong>JITAI (the intervention):</strong> Adapts <em>when</em> and <em>what</em> support to deliver based on a user's changing state and context, built from <strong>6 components</strong> (decision points, tailoring variables, intervention options, decision rules, proximal &amp; distal outcomes).</li>
+<li><strong>MRT (the experiment):</strong> Serially randomizes each participant across many decision points to learn what works, for whom, and when.</li>
+<li><strong>Classical vs. Outcome-Adaptive MRT:</strong> Classical MRTs use fixed or burden-constrained probabilities and analyze offline; outcome-adaptive MRTs update probabilities online via reinforcement learning (RL).</li>
+</ul>
+:::
+
+::: {.column width="54%"}
+![](assets/box1_clean.png){.paper-shot style="max-height: 290px;"}
+<div class="shot-cap">Box 1 (p. 61): The 6 JITAI components.</div>
+
+![](assets/shot_p64_categories.png){.paper-shot style="max-height: 175px;"}
+<div class="shot-cap">p. 64: Classical (StayWell at Home) vs. outcome-adaptive (DIAMANTE).</div>
+:::
+:::
+
+::: {.notes}
+Shared vocabulary refresher backed directly by Box 1 (p. 61) and the classical vs. outcome-adaptive split on p. 64.
+:::
+
+---
+
+## Quick Primer (3/4) — Case Study 1: StayWell at Home <span class="section-pill">Primer</span> {data-part="primer"}
+
+<div class="block-card" style="margin-bottom: 10px;">
+<p style="font-size: 0.82em;"><strong>StayWell at Home (pp. 61–62):</strong> 60-day <strong>classical MRT</strong> using uniform daily text messages (coping skills vs. behavioral activation across 3 daily timeframes) to help adults manage depression and anxiety during COVID-19.</p>
+</div>
+
+![](assets/fig1_clean.png){.paper-shot style="max-height: 455px;"}
+<div class="shot-cap">Figure 1 (p. 62): Full StayWell at Home MRT schematic.</div>
+
+::: {.notes}
+Give Figure 1 full-slide visibility so everyone can actually read every box clearly before we critique it!
+:::
+
+---
+
+## Quick Primer (4/4) — Case Study 2: DIAMANTE <span class="section-pill">Primer</span> {data-part="primer"}
+
+<div class="block-card" style="margin-bottom: 10px;">
+<p style="font-size: 0.82em;"><strong>DIAMANTE (pp. 62–63):</strong> 6-month <strong>3-arm RCT</strong> with embedded classical (uniform random) and <strong>RL-adaptive</strong> (Thompson sampling) MRTs targeting comorbid diabetes and depression via daily step counts.</p>
+</div>
+
+![](assets/fig2_clean.png){.paper-shot style="max-height: 465px;"}
+<div class="shot-cap">Figure 2 (p. 63): Full DIAMANTE MRT schematic.</div>
+
+::: {.notes}
+Give Figure 2 full-slide visibility so the macro 3-arm RCT + embedded MRT structure is immediately clear.
+:::
+
+---
+
+## {.question-slide data-part="block1"}
+
+<div class="q-shell">
+<div class="session-pill">Section 1 · Scientific Contribution · 1/7</div>
+<div class="q-text">What is the research question, and why does it matter?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Scientific Contribution (1/7) — Question & Why It Matters <span class="section-pill">Section 1</span> {data-part="block1"}
+
+::: {.columns}
+::: {.column width="54%"}
+<div class="block-card">
+<h3>What is the research question?</h3>
+<ul class="clean-list">
+<li>Asks how <strong>MRTs</strong> (both classical and outcome-adaptive) can be designed and analyzed to build evidence-based <strong>JITAIs</strong> in public health.</li>
+</ul>
+</div>
+
+<div class="block-card">
+<h3>Why does it matter?</h3>
+<ul class="clean-list">
+<li>JITAIs and MRTs remain <strong>underadopted in public health</strong> partly because of unfamiliarity with their concepts, designs, and statistical analysis methods (p. 60).</li>
+</ul>
+</div>
+:::
+
+::: {.column width="46%"}
+![](assets/shot_p60_aim.png){.paper-shot style="max-height: 485px;"}
+<div class="shot-cap">Introduction (p. 60): Unfamiliarity in public health &amp; paper aim.</div>
+:::
+:::
+
+::: {.notes}
+Clear framing of the research question and motivation, verified directly against p. 60.
+:::
+
+---
+
+## {.question-slide data-part="block1"}
+
+<div class="q-shell">
+<div class="session-pill">Section 1 · Scientific Contribution · 2/7</div>
+<div class="q-text">What is the claimed contribution, and is it new relative to prior work?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Scientific Contribution (2/7) — Claimed Contribution & Novelty <span class="section-pill">Section 1</span> {data-part="block1"}
+
+::: {.columns}
+::: {.column width="44%"}
+<div class="block-card">
+<h3>What is the claimed contribution, and is it new?</h3>
+<ul class="clean-list">
+<li>The contribution is <strong>pedagogical framing</strong> rather than new methodology or empirical results.</li>
+<li>Translates existing biostatistical and RL literature (<strong>2010–2022</strong>) into an equation-free overview for public health readers.</li>
+<li>Compiles a practical <strong>methods &amp; software catalog</strong> in <strong>Box 2</strong> (p. 66).</li>
+</ul>
+</div>
+
+![](assets/shot_p68_refs_4to6.png){.paper-shot style="max-height: 225px; margin-top: 8px;"}
+<div class="shot-cap">References 4–6 (p. 68): Foundational JITAI/MRT work dates to 2015–2018 (and EMIs to 2010, Ref. 2).</div>
+:::
+
+::: {.column width="56%"}
+![](assets/box2_clean.png){.paper-shot style="max-height: 515px;"}
+<div class="shot-cap">Box 2 (p. 66): Compiled sample-size and analysis software catalog.</div>
+:::
+:::
+
+::: {.notes}
+Both claims on this slide have direct proof: the foundational literature dates (Refs 4–6 on p. 68) and the practical Box 2 software table (p. 66).
+:::
+
+---
+
+## {.question-slide data-part="block1"}
+
+<div class="q-shell">
+<div class="session-pill">Section 1 · Scientific Contribution · 3/7</div>
+<div class="q-text">Is the case-study evidence appropriate? How was it collected or selected?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Scientific Contribution (3/7) — Case-Study Evidence & Scope <span class="section-pill">Section 1</span> {data-part="block1"}
+
+::: {.columns}
+::: {.column width="48%"}
+<div class="block-card warn">
+<h3>Is the case-study evidence appropriate?</h3>
+<ul class="clean-list">
+<li><strong>No new empirical data</strong> are presented; the paper relies on two <strong>ongoing text-messaging protocols</strong> (StayWell at Home and DIAMANTE) whose MRT analyses are unfinished (p. 62).</li>
+<li>Both protocols come from the <strong>authors' own research circle</strong> (e.g., Deliu &amp; Chakraborty co-authored Refs. 28 &amp; 47).</li>
+<li>As a narrative <em>Analytic Essay</em> with <strong>no stated literature-selection criteria</strong>, it is unclear whether cited methods represent the full field.</li>
+</ul>
+</div>
+
+![](assets/shot_p60_analytic_essay.png){.paper-shot style="max-height: 56px; margin-top: 8px;"}
+<div class="shot-cap">p. 60 footer: Published as an "Analytic Essay" — no systematic search or inclusion criteria reported.</div>
+:::
+
+::: {.column width="52%"}
+![](assets/shot_p62_staywell_underway.png){.paper-shot style="max-height: 130px;"}
+<div class="shot-cap">StayWell at Home (p. 62): MRT analysis still underway.</div>
+
+![](assets/shot_p62_diamante_underway.png){.paper-shot style="max-height: 120px;"}
+<div class="shot-cap">DIAMANTE (p. 62): Data collection still underway.</div>
+
+![](assets/shot_p69_ref47_circle.png){.paper-shot style="max-height: 155px;"}
+<div class="shot-cap">Ref. 47 (p. 69) — &amp; Ref. 28 (p. 68): Authors' own collaborative circle (Figueroa, Aguilera, Deliu, Chakraborty).</div>
+:::
+:::
+
+::: {.notes}
+This splits the old dense Data & Methods slide cleanly into TWO focused slides! Every claim about ongoing protocols, author overlap, and narrative essay format is proven right here.
+:::
+
+---
+
+## {.question-slide data-part="block1"}
+
+<div class="q-shell">
+<div class="session-pill">Section 1 · Scientific Contribution · 4/7</div>
+<div class="q-text">Are the statistical methods sound, and what assumptions are hidden?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Scientific Contribution (4/7) — Methods & Hidden Assumptions <span class="section-pill">Section 1</span> {data-part="block1"}
+
+::: {.columns}
+::: {.column width="47%"}
+<div class="block-card">
+<h3>Are the statistical methods sound?</h3>
+<ul class="tight-list">
+<li>Yes — grounded in valid literature: <strong>WCLS</strong> for continuous outcomes (Boruvka et al.<sup>21</sup>), <strong>semiparametric estimators</strong> for binary outcomes (Qian et al.<sup>37</sup>), and <strong>Thompson sampling</strong> for RL (p. 66–67).</li>
+</ul>
+</div>
+
+<div class="block-card warn">
+<h3>What assumptions are hidden?</h3>
+<ul class="tight-list">
+<li><strong>Daily SMS timing:</strong> Assumes <em>"meaningful changes in an individual's context were expected to occur daily"</em> (p. 63), justifying 1 decision point/day.</li>
+<li><strong>Clean live RL:</strong> Praises Thompson sampling's theoretical &amp; empirical performance (p. 66) while hiding real-world headaches: noisy daily rewards, delayed effects, and missing inputs.</li>
+</ul>
+</div>
+
+![](assets/shot_p63_daily_assumption.png){.paper-shot style="max-height: 165px;"}
+<div class="shot-cap">p. 63: Explicit assumption behind once-daily decision points.</div>
+:::
+
+::: {.column width="53%"}
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start;">
+<div>
+
+  ![](assets/shot_p67_wcls_binary.png){.paper-shot style="max-height: 495px;"}
+  <div class="shot-cap">p. 67: WCLS (continuous) &amp; Qian semiparametric (binary).</div>
+</div>
+<div>
+
+  ![](assets/shot_p66_thompson.png){.paper-shot style="max-height: 310px;"}
+  <div class="shot-cap">p. 66: Thompson sampling presented without real-world RL caveats.</div>
+</div>
+</div>
+:::
+:::
+
+::: {.notes}
+Second half of the old Slide 9/17 — now crystal clear! Every single statistical method and every hidden assumption has its own legible screenshot.
+:::
+
+---
+
+## {.question-slide data-part="block1"}
+
+<div class="q-shell">
+<div class="session-pill">Section 1 · Scientific Contribution · 5/7</div>
+<div class="q-text">Do the results and cited evidence support the conclusions?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Scientific Contribution (5/7) — Evidence vs. Conclusions <span class="section-pill">Section 1</span> {data-part="block1"}
+
+<p style="font-size: 0.8em; margin: 0 0 10px 0;">
+The conceptual case for MRTs is well supported, <strong>but the public-health effectiveness &amp; equity claims are not</strong> (neither trial has finished its MRT analysis, p. 62):
+</p>
+
+::: {.columns}
+::: {.column width="50%"}
+<div class="block-card warn" style="padding: 10px 14px;">
+<h3>StayWell (p. 65 &amp; Ref. 11)</h3>
+<p style="font-size: 0.76em;">Cites improved symptoms as <em>"beneficial"</em> — yet Ref. 11 is an <strong>uncontrolled pre–post study</strong> of uniform non-adaptive texts.</p>
+</div>
+
+![](assets/shot_p65_staywell_claim.png){.paper-shot style="max-height: 185px;"}
+<div class="shot-cap" style="margin: 3px 0;">p. 65 claim ↓ Ref. 11 (p. 68)</div>
+
+![](assets/shot_p68_ref11.png){.paper-shot style="max-height: 135px;"}
+
+:::
+
+::: {.column width="50%"}
+<div class="block-card warn" style="padding: 10px 14px;">
+<h3>DIAMANTE (p. 65 &amp; Ref. 28)</h3>
+<p style="font-size: 0.76em;">Cites <em>"demonstrated effectiveness"</em> for vulnerable clinical patients — yet Ref. 28 is a <strong>pilot study in university students</strong>.</p>
+</div>
+
+![](assets/shot_p65_diamante.png){.paper-shot style="max-height: 215px;"}
+<div class="shot-cap" style="margin: 3px 0;">p. 65 claim ↓ Ref. 28 (p. 68)</div>
+
+![](assets/shot_p68_ref28.png){.paper-shot style="max-height: 120px;"}
+
+:::
+:::
+
+::: {.notes}
+Both effectiveness claims side by side with their actual reference entries on p. 68 — undeniable visual evidence.
+:::
+
+---
+
+## {.question-slide data-part="block1"}
+
+<div class="q-shell">
+<div class="session-pill">Section 1 · Scientific Contribution · 6/7</div>
+<div class="q-text">What is reproducible? Are code, software, and data available?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Scientific Contribution (6/7) — Reproducibility & Software <span class="section-pill">Section 1</span> {data-part="block1"}
+
+::: {.columns}
+::: {.column width="40%"}
+<div class="block-card">
+<h3>What is reproducible?</h3>
+<ul class="clean-list">
+<li><strong>No trial data or analysis scripts</strong> accompany the paper itself (narrative review; no human participants involved, p. 68).</li>
+<li><strong>Strong practical tooling in Box 2 (p. 66):</strong>
+  <ul style="margin-top: 6px;">
+  <li>R Shiny sample-size calculators (continuous, binary, flexible)</li>
+  <li>GitHub repositories for stratified MRT, binary outcomes, &amp; moderation</li>
+  <li>Standard packages: R <code>geepack</code> / <code>geeM</code>, SAS <code>PROC GEE</code>, Stata <code>xtgee</code></li>
+  </ul>
+</li>
+</ul>
+</div>
+:::
+
+::: {.column width="60%"}
+![](assets/box2_clean.png){.paper-shot style="max-height: 520px;"}
+<div class="shot-cap">Box 2 (p. 66): Full software &amp; code reproducibility catalog.</div>
+:::
+:::
+
+::: {.notes}
+Gives Box 2 full room so colleagues can see the exact Shiny apps, GitHub repos, and R/SAS/Stata packages.
+:::
+
+---
+
+## {.question-slide data-part="block1"}
+
+<div class="q-shell">
+<div class="session-pill">Section 1 · Scientific Contribution · 7/7</div>
+<div class="q-text">What would we do differently, and how could we use this in GEOTEC / SyMptOMS?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Scientific Contribution (7/7) — Alternatives & GEOTEC Use <span class="section-pill">Section 1</span> {data-part="block1"}
+
+::: {.columns}
+::: {.column width="52%"}
+<div class="block-card">
+<h3>What would we do differently?</h3>
+<ul class="tight-list">
+<li>Pair one <strong>completed wearable/sensor MRT</strong> (e.g., <strong>HeartSteps I</strong>, already published in Ref. 15!) with one ongoing RL-adaptive trial so readers see real MRT findings alongside emerging designs.</li>
+<li>Add a <strong>decision table</strong> comparing RCT vs. Classical MRT vs. Outcome-Adaptive MRT (when to use each, sample size requirements, and operational costs).</li>
+</ul>
+</div>
+
+<div class="block-card">
+<h3>How could we use this in GEOTEC / SyMptOMS?</h3>
+<ul class="tight-list">
+<li>Use the <strong>4 MRT research questions (p. 61)</strong> and <strong>Box 1's 6 components</strong> to structure future context-aware intervention protocols.</li>
+<li>Bookmark <strong>Box 2's sample-size calculators and WCLS tools</strong> for our own passive-sensing and mHealth studies.</li>
+</ul>
+</div>
+:::
+
+::: {.column width="48%"}
+![](assets/shot_p68_ref15_heartsteps.png){.paper-shot style="max-height: 155px;"}
+<div class="shot-cap">Ref. 15 (p. 68): HeartSteps already had published MRT efficacy results in 2019!</div>
+
+![](assets/shot_p61_4questions.png){.paper-shot style="max-height: 300px;"}
+<div class="shot-cap">p. 61: The 4 MRT research questions to reuse in GEOTEC / SyMptOMS protocols.</div>
+:::
+:::
+
+::: {.notes}
+Connects the critique directly to actionable tools for GEOTEC / SyMptOMS!
+:::
+
+---
+
+## {.question-slide data-part="block2"}
+
+<div class="q-shell">
+<div class="session-pill">Section 2 · mHealth / JITAI / MRT Checks · 1/5</div>
+<div class="q-text">How well do the case studies handle context, timing, and participant availability?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## mHealth, JITAI & MRT Checks (1/5) — Context & Availability <span class="section-pill">Section 2</span> {data-part="block2"}
+
+::: {.columns}
+::: {.column width="48%"}
+<div class="block-card warn">
+<h3>Context, timing &amp; availability</h3>
+<ul class="clean-list">
+<li><strong>p. 60</strong> states JITAIs require <strong>continuous monitoring via mobile or wearable sensors</strong> — yet both case studies use once-a-day text messages.</li>
+<li><strong>Participant availability</strong> (not texting while driving/walking in HeartSteps I) gets only <strong>2 sentences on p. 63</strong> and is never discussed for StayWell or DIAMANTE.</li>
+<li><strong>StayWell</strong> sends a text every day with <strong>no "no-message" option</strong> (Fig. 1, Factor M), making it harder to test <em>"intervene only when needed."</em></li>
+</ul>
+</div>
+:::
+
+::: {.column width="52%"}
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+<div>
+
+  ![](assets/shot_p60_sensors.png){.paper-shot style="max-height: 245px;"}
+  <div class="shot-cap">p. 60: Continuous sensor monitoring.</div>
+</div>
+<div>
+
+  ![](assets/shot_p63_heartsteps.png){.paper-shot style="max-height: 245px;"}
+  <div class="shot-cap">p. 63: Availability gets just 2 sentences.</div>
+</div>
+</div>
+
+![](assets/shot_fig1_factor_m.png){.paper-shot style="max-height: 175px; margin-top: 4px;"}
+<div class="shot-cap">Fig. 1 (p. 62): StayWell Factor M has only Coping skills &amp; Behavioral activation — no "No message" arm.</div>
+:::
+:::
+
+::: {.notes}
+All three Context & Timing points have dedicated visual proof straight from pp. 60, 62, and 63.
+:::
+
+---
+
+## {.question-slide data-part="block2"}
+
+<div class="q-shell">
+<div class="session-pill">Section 2 · mHealth / JITAI / MRT Checks · 2/5</div>
+<div class="q-text">How does the paper distinguish outcomes and motivate causal modeling in MRTs?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## mHealth, JITAI & MRT Checks (2/5) — Outcomes & Causality <span class="section-pill">Section 2</span> {data-part="block2"}
+
+::: {.columns}
+::: {.column width="46%"}
+<div class="block-card">
+<h3>What the paper gets right</h3>
+<ul class="clean-list">
+<li><strong>Proximal outcomes (p. 63):</strong> Clearly distinguishes <strong>mediators</strong> (daily steps for diabetes/depression) from <strong>short-term measures</strong> of the distal outcome (daily mood for depression/anxiety).</li>
+<li><strong>Causal modeling (pp. 66–67):</strong> Correctly explains why standard longitudinal models (GEE, mixed effects) fail with <strong>time-varying treatments</strong> and <strong>endogenous covariates</strong>, motivating <strong>weighted and centered least squares (WCLS)</strong>.</li>
+</ul>
+</div>
+:::
+
+::: {.column width="54%"}
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start;">
+<div>
+
+  ![](assets/shot_p63_proximal_types.png){.paper-shot style="max-height: 490px;"}
+  <div class="shot-cap">p. 63: Mediators vs. short-term measures.</div>
+</div>
+<div>
+
+  ![](assets/shot_p66_endogenous.png){.paper-shot style="max-height: 155px;"}
+  <div class="shot-cap">p. 66: Time-varying + endogenous covariates.</div>
+
+  ![](assets/shot_p67_wcls_binary.png){.paper-shot style="max-height: 280px;"}
+  <div class="shot-cap">p. 67: Motivating WCLS.</div>
+</div>
+</div>
+:::
+:::
+
+::: {.notes}
+A fair, balanced credit slide — showing the exact passages where the paper nails proximal outcome types and causal motivation.
+:::
+
+---
+
+## {.question-slide data-part="block2"}
+
+<div class="q-shell">
+<div class="session-pill">Section 2 · mHealth / JITAI / MRT Checks · 3/5</div>
+<div class="q-text">How fairly does the paper weigh classical vs. outcome-adaptive MRT trade-offs?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## mHealth, JITAI & MRT Checks (3/5) — Classical vs. Adaptive <span class="section-pill">Section 2</span> {data-part="block2"}
+
+::: {.columns}
+::: {.column width="46%"}
+<div class="block-card warn">
+<h3>Trade-offs &amp; internal tension</h3>
+<ul class="tight-list">
+<li><strong>p. 64</strong> declares outcome-adaptive MRTs <strong>"more ethical and efficient"</strong> — then 15 lines later concedes <strong>"statistical inefficiency caused by unequal allocation"</strong> and <strong>"ethical issues."</strong></li>
+<li>Claims adaptive MRTs <strong>save money by avoiding useless covariates</strong> without explaining how.</li>
+<li><strong>Section 7.1 &amp; Box 2</strong> provide <strong>no sample-size methods for outcome-adaptive MRTs</strong> (only classical, stratified, and flexible designs).</li>
+</ul>
+</div>
+
+![](assets/shot_box2_ss_only.png){.paper-shot style="max-height: 175px; margin-top: 8px;"}
+<div class="shot-cap">Box 2 (p. 66): All 4 sample-size calculators are non-adaptive!</div>
+:::
+
+::: {.column width="54%"}
+![](assets/shot_p64_ethical.png){.paper-shot style="max-height: 118px;"}
+<div class="shot-cap" style="margin: 2px 0;">p. 64 col 3 (top) ↓ 10 lines down</div>
+
+![](assets/shot_p64_money.png){.paper-shot style="max-height: 122px;"}
+<div class="shot-cap" style="margin: 2px 0;">↓ Literally the very next paragraph (p. 64 col 3)</div>
+
+![](assets/shot_p64_inefficient.png){.paper-shot style="max-height: 215px;"}
+
+:::
+:::
+
+::: {.notes}
+Now every single claim on Trade-offs has big, crisp screenshots — including the missing adaptive sample size in Box 2!
+:::
+
+---
+
+## {.question-slide data-part="block2"}
+
+<div class="q-shell">
+<div class="session-pill">Section 2 · mHealth / JITAI / MRT Checks · 4/5</div>
+<div class="q-text">How well does the paper address variable selection, burden, and missing data?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## mHealth, JITAI & MRT Checks (4/5) — Missingness & Burden <span class="section-pill">Section 2</span> {data-part="block2"}
+
+::: {.columns}
+::: {.column width="50%"}
+<div class="block-card warn">
+<h3>Variable selection (p. 67)</h3>
+<ul class="clean-list">
+<li>Calls running many WCLS moderation tests <strong>"inconvenient and burdensome"</strong> — understating the real statistical risks of <strong>multiple testing, false positives, and overfitting</strong>.</li>
+</ul>
+</div>
+
+![](assets/shot_p67_varsel.png){.paper-shot style="max-height: 270px; margin-top: 10px;"}
+<div class="shot-cap">p. 67 (Variable Selection — entire subsection is 5 sentences).</div>
+:::
+
+::: {.column width="50%"}
+<div class="block-card warn">
+<h3>Missing data (p. 67)</h3>
+<ul class="clean-list">
+<li>Cites <strong>"670 days with missing steps and 3 participants with 2 or fewer days"</strong> with <strong>no denominators</strong>, and never addresses how <strong>live RL</strong> handles missing yesterday's data.</li>
+</ul>
+</div>
+
+![](assets/shot_p67_missing.png){.paper-shot style="max-height: 270px; margin-top: 10px;"}
+<div class="shot-cap">p. 67 (Missing Data — entire subsection is 6 sentences).</div>
+:::
+:::
+
+::: {.notes}
+Giving Missingness & Burden its own slide makes both p. 67 excerpts large and unmistakably legible!
+:::
+
+---
+
+## {.question-slide data-part="block2"}
+
+<div class="q-shell">
+<div class="session-pill">Section 2 · mHealth / JITAI / MRT Checks · 5/5</div>
+<div class="q-text">How convincing are the paper’s claims on health equity and generalisation?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## mHealth, JITAI & MRT Checks (5/5) — Equity & Generalisation <span class="section-pill">Section 2</span> {data-part="block2"}
+
+::: {.columns}
+::: {.column width="50%"}
+<div class="block-card warn">
+<h3>Equity &amp; generalisation gaps</h3>
+<ul class="tight-list">
+<li>Argues high mobile uptake reduces health disparities (p. 65) and even calls JITAIs a <strong>"plausible substitute for face-to-face interactions."</strong></li>
+<li>Silent on <strong>digital-divide barriers</strong>: smartphones vs. basic phones, wearable costs, data plans, digital literacy, language inclusion (note StayWell required a functioning phone &amp; English/Spanish, p. 61), and continuous-tracking privacy.</li>
+<li>Generalising from a <strong>university student pilot (Ref. 28)</strong> to low-income, low-health-literacy clinical patients with diabetes &amp; depression (p. 65) is a major <strong>transferability gap</strong>.</li>
+</ul>
+</div>
+
+![](assets/shot_p61_staywell_elig.png){.paper-shot style="max-height: 120px; margin-top: 6px;"}
+<div class="shot-cap">p. 61: Even StayWell required a functioning phone &amp; English/Spanish.</div>
+:::
+
+::: {.column width="50%"}
+![](assets/shot_p65_substitute.png){.paper-shot style="max-height: 170px;"}
+<div class="shot-cap" style="margin: 2px 0 6px 0;">p. 65: Framed as a "plausible substitute" for face-to-face care.</div>
+
+![](assets/shot_p65_diamante.png){.paper-shot style="max-height: 175px;"}
+<div class="shot-cap" style="margin: 2px 0 6px 0;">p. 65 clinical equity claim ↓ Ref. 28 (p. 68)</div>
+
+![](assets/shot_p68_ref28.png){.paper-shot style="max-height: 105px;"}
+
+:::
+:::
+
+::: {.notes}
+All three equity & transferability points backed by direct screenshots from pp. 61, 65, and 68.
+:::
+
+---
+
+## {.question-slide data-part="block3"}
+
+<div class="q-shell">
+<div class="session-pill">Section 3 · Writing Style · 1/6</div>
+<div class="q-text">Do the title, abstract, and introduction frame the contribution clearly without unnecessary repetition?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Writing Style (1/6) — Framing & Repetition <span class="section-pill">Section 3</span> {data-part="block3"}
+
+::: {.columns}
+::: {.column width="46%"}
+<div class="block-card">
+<h3>Title &amp; abstract</h3>
+<ul class="tight-list">
+<li>Scope is clear, though the abstract leans heavily on buzzwords (<strong>"novel," "cutting-edge"</strong>) for methods rooted in 2010–2018 literature.</li>
+</ul>
+</div>
+
+<div class="block-card warn">
+<h3>Introduction motivation &amp; repetition</h3>
+<ul class="tight-list">
+<li>Good conceptual split between JITAIs and MRTs and a clear roadmap — <strong>but</strong> the first body sentence nearly copy-pastes the abstract.</li>
+<li>The JITAI definition is repeated <strong>3 times in 2 pages</strong> (Abstract p. 60 → Intro p. 60 → Overview p. 61).</li>
+</ul>
+</div>
+
+![](assets/shot_p61_overview_repeat.png){.paper-shot style="max-height: 135px; margin-top: 6px;"}
+<div class="shot-cap">3rd definition — Overview opening (p. 61).</div>
+:::
+
+::: {.column width="54%"}
+![](assets/shot_p60_abstract_buzz.png){.paper-shot style="max-height: 185px;"}
+<div class="shot-cap">1st definition + buzzwords — Abstract (p. 60).</div>
+
+![](assets/shot_p60_intro_repeat.png){.paper-shot style="max-height: 270px;"}
+<div class="shot-cap">2nd definition (near copy-paste) — Introduction opening (p. 60).</div>
+:::
+:::
+
+::: {.notes}
+Visual proof of all three consecutive JITAI definitions across pp. 60–61 plus the "novel" / "cutting-edge" framing.
+:::
+
+---
+
+## {.question-slide data-part="block3"}
+
+<div class="q-shell">
+<div class="session-pill">Section 3 · Writing Style · 2/6</div>
+<div class="q-text">Can you follow the methods well enough to apply or replicate them?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Writing Style (2/6) — Methods Clarity & Jargon <span class="section-pill">Section 3</span> {data-part="block3"}
+
+::: {.columns}
+::: {.column width="48%"}
+<div class="block-card warn">
+<h3>Can you follow the methods well enough to apply them?</h3>
+<ul class="clean-list">
+<li>High-level intuition is strong, <strong>but key terms go undefined</strong>:
+  <ul style="margin-top: 6px;">
+  <li><strong>"Causal excursion effect"</strong> appears <strong>7 times</strong> (Box 2 + p. 67) with <strong>zero definition</strong>.</li>
+  <li><strong>"Contextual multiarmed bandits"</strong> (p. 66) is dropped without plain-English explanation.</li>
+  </ul>
+</li>
+<li><strong>GEE whiplash (p. 67):</strong> Warns GEE gives <em>inconsistent</em> causal estimates, then tells readers to compute WCLS using GEE software <em>"with some modifications"</em> without stating what changes.</li>
+</ul>
+</div>
+
+![](assets/shot_p66_bandits.png){.paper-shot style="max-height: 155px; margin-top: 6px;"}
+<div class="shot-cap">p. 66: "contextual multiarmed bandits" — never explained.</div>
+:::
+
+::: {.column width="52%"}
+![](assets/shot_p67_gee_excursion.png){.paper-shot style="max-height: 515px;"}
+<div class="shot-cap">p. 67: GEE "inconsistent" → undefined "causal excursion" → "standard software for GEE".</div>
+:::
+:::
+
+::: {.notes}
+Everything in Methods Clarity is visually verified on pp. 66–67 without shrinking a single word.
+:::
+
+---
+
+## {.question-slide data-part="block3"}
+
+<div class="q-shell">
+<div class="session-pill">Section 3 · Writing Style · 3/6</div>
+<div class="q-text">Are Box 1 and Figure 1 consistent with the main text?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Writing Style (3/6) — Visual Mismatches (1/2): Box 1 & Fig. 1 <span class="section-pill">Section 3</span> {data-part="block3"}
+
+::: {.columns}
+::: {.column width="50%"}
+<div class="block-card warn" style="padding: 10px 14px;">
+<h3>Mismatch 1 — Box 1 (p. 61)</h3>
+<p style="font-size: 0.76em;">Lists <strong>"Diabetes and depression"</strong> as Distal outcomes (diagnoses, not outcomes) and forward-references DIAMANTE &amp; <strong>RL (linear Thompson sampling)</strong> before either is introduced.</p>
+</div>
+
+![](assets/box1_mismatch.png){.paper-shot style="max-height: 340px; margin-top: 8px;"}
+<div class="shot-cap">Box 1 (p. 61): Highlighted forward RL reference &amp; disease-as-outcome slip.</div>
+:::
+
+::: {.column width="50%"}
+<div class="block-card warn" style="padding: 10px 14px;">
+<h3>Mismatch 2 — StayWell mood timing (p. 61 vs. Fig. 1)</h3>
+<p style="font-size: 0.76em;">Text says mood rating <strong>"in the following 3 hours"</strong> (p. 61), while Figure 1 says <strong>"End of the day"</strong> (p. 62).</p>
+</div>
+
+![](assets/shot_p61_3hours.png){.paper-shot style="max-height: 145px; margin-top: 6px;"}
+<div class="shot-cap" style="margin: 2px 0;">p. 61 text vs. Fig. 1 (p. 62)</div>
+
+![](assets/fig1_mismatch.png){.paper-shot style="max-height: 235px;"}
+
+:::
+:::
+
+::: {.notes}
+Splitting the 4 visual mismatches across 2 slides keeps Box 1, p. 61 text, and Figure 1 completely legible!
+:::
+
+---
+
+## {.question-slide data-part="block3"}
+
+<div class="q-shell">
+<div class="session-pill">Section 3 · Writing Style · 4/6</div>
+<div class="q-text">Are Figure 2 and Box 2 consistent with the main text?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Writing Style (4/6) — Visual Mismatches (2/2): Fig. 2 & Box 2 <span class="section-pill">Section 3</span> {data-part="block3"}
+
+::: {.columns}
+::: {.column width="54%"}
+<div class="block-card warn" style="padding: 10px 14px;">
+<h3>Mismatch 3 — DIAMANTE Group A (Fig. 2, p. 63)</h3>
+<p style="font-size: 0.76em;">Labeled <strong>"static messaging"</strong> on the left, yet <strong>"Randomize uniformly"</strong> on the right.</p>
+</div>
+
+![](assets/fig2_mismatch.png){.paper-shot style="max-height: 410px; margin-top: 6px;"}
+<div class="shot-cap">Figure 2 (p. 63): Conflicting Group A labels inside the same figure.</div>
+:::
+
+::: {.column width="46%"}
+<div class="block-card warn" style="padding: 10px 14px;">
+<h3>Mismatch 4 — Binary calculator (p. 65 vs. Box 2)</h3>
+<p style="font-size: 0.76em;">Text (p. 65) says the methodology article is <strong>not yet published online</strong>, while Box 2 (p. 66) cites published <strong>Qian et al.<sup>14</sup> (2022)</strong>.</p>
+</div>
+
+![](assets/shot_p65_unpublished.png){.paper-shot style="max-height: 205px; margin-top: 14px;"}
+<div class="shot-cap" style="margin: 4px 0;">p. 65 text ↓ Box 2 (p. 66)</div>
+
+![](assets/box2_qian_row.png){.paper-shot style="max-height: 95px;"}
+
+:::
+:::
+
+::: {.notes}
+Second pair of visual mismatches — both crystal clear and immediately verifiable on screen.
+:::
+
+---
+
+## {.question-slide data-part="block3"}
+
+<div class="q-shell">
+<div class="session-pill">Section 3 · Writing Style · 5/6</div>
+<div class="q-text">Are the paper’s limitations stated honestly and consistently across sections?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Writing Style (5/6) — Honesty on Limitations <span class="section-pill">Section 3</span> {data-part="block3"}
+
+::: {.columns}
+::: {.column width="42%"}
+<div class="block-card">
+<h3>What is candid</h3>
+<ul class="tight-list">
+<li>Openly acknowledges unresolved statistical gaps: <strong>ordinal &amp; count proximal outcomes</strong> (p. 65, 67), <strong>variable selection</strong> (p. 67), and <strong>missing data</strong> (p. 67).</li>
+</ul>
+</div>
+
+![](assets/shot_p65_open_questions.png){.paper-shot style="max-height: 270px; margin-top: 6px;"}
+<div class="shot-cap">p. 65: Honest acknowledgment of open count/ordinal gaps.</div>
+:::
+
+::: {.column width="58%"}
+<div class="block-card warn">
+<h3>What is missing</h3>
+<ul class="tight-list">
+<li><strong>Section 7.2 ("Randomization Probability Updates", pp. 65–66)</strong> sits inside <em>"Statistical Challenges"</em> — yet names <strong>zero challenges</strong> (only praises RL &amp; Thompson sampling).</li>
+</ul>
+</div>
+
+![](assets/shot_p66_sec72_no_challenges.png){.paper-shot style="max-height: 340px; margin-top: 6px;"}
+<div class="shot-cap">p. 66: The entire remainder of Section 7.2 — zero challenges discussed before Data Analysis begins.</div>
+:::
+:::
+
+::: {.notes}
+Shows both sides fairly: candid on ordinal/count/variable-selection/missingness gaps, yet Section 7.2 contains zero actual challenges.
+:::
+
+---
+
+## {.question-slide data-part="block3"}
+
+<div class="q-shell">
+<div class="session-pill">Section 3 · Writing Style · 6/6</div>
+<div class="q-text">What should we borrow — and what should we avoid — in our own papers?</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+
+::: {.notes}
+Open floor question — let participants share their answers before advancing to the findings on the next slide.
+:::
+
+---
+
+## Writing Style (6/6) — Borrow vs. Avoid <span class="section-pill">Takeaways</span> {data-part="block3"}
+
+::: {.columns}
+::: {.column width="50%"}
+<div class="compare-box compare-borrow">
+<h3>What to borrow in our own papers</h3>
+<ul class="tight-list">
+<li>Anchoring a method with a <strong>crisp numbered list of research questions</strong> (p. 61).</li>
+<li><strong>Concrete, equation-free domain examples</strong> (HeartSteps I driving example) to explain technical concepts.</li>
+<li>Including a practical <strong>"Methods &amp; Software" catalog</strong> (Box 2) with direct links to code and tools.</li>
+</ul>
+
+<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: center;">
+  <img src="assets/shot_p61_4questions.png" class="paper-shot" style="max-height: 150px;">
+  <img src="assets/shot_p63_heartsteps.png" class="paper-shot" style="max-height: 150px;">
+</div>
+</div>
+:::
+
+::: {.column width="50%"}
+<div class="compare-box compare-avoid">
+<h3>What to avoid in our own papers</h3>
+<ul class="tight-list">
+<li><strong>Repeating core definitions</strong> multiple times while compressing key limitations into 5–6 sentences.</li>
+<li>Leaving central technical estimands undefined (<em>"causal excursion effect"</em>) or <strong>reporting counts without denominators</strong>.</li>
+<li>Citing a <strong>student pilot as clinical equity evidence</strong> without disclosing the sample, and letting text, boxes, and figures drift out of sync.</li>
+</ul>
+
+<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: center;">
+  <img src="assets/shot_p68_ref28.png" class="paper-shot" style="max-height: 145px;">
+  <img src="assets/shot_p67_missing.png" class="paper-shot" style="max-height: 145px;">
+</div>
+</div>
+:::
+:::
+
+::: {.notes}
+Final actionable takeaways for our GEOTEC manuscripts and peer reviews!
+:::
+
+---
+
+## {.opener-clean data-state="hide-chrome"}
+
+<div class="end-finally-grid" style="height: 610px;">
+<div style="text-align: center;">
+<img src="assets/meme_disappointed_cricket%20.png" style="max-height: 470px; display: block; margin: 0 auto;" alt="Disappointed fan">
+</div>
+<div>
+<div class="session-pill">QUIZ N° 1 · CALLBACK</div>
+<div class="cover-title" style="font-size: 2.35em; margin-bottom: 16px;">Finally</div>
+<div class="cover-bar" style="margin-bottom: 22px;"></div>
+<div class="funny-card warn">
+<div class="end-finally-q" style="margin-bottom: 12px;">Did anyone find this sentence yet?</div>
+<div class="end-finally-quote">“Few conventional MRTs utilize online reinforcement learning for the purpose of updating randomization probabilities.”</div>
+</div>
+</div>
+</div>
+
+::: {.notes}
+Callback to the opening 30-second challenge! Pause for a few seconds to see if anyone raises their hand.
+:::
+
+---
+
+## {.opener-clean data-state="hide-chrome"}
+
+<div class="end-no-wrap">
+<div class="end-no-text">No!!!</div>
+</div>
+
+::: {.notes}
+Dramatic pause before the final punchline!
+:::
+
+---
+
+## {.geotec-cover data-state="hide-chrome"}
+
+<div class="closing-grid">
+<div style="text-align: center;">
+<img src="assets/meme_doggy.png" style="max-height: 430px; display: block; margin: 0 auto;" alt="Smug doggy">
+</div>
+
+<div>
+<div class="session-pill">SESSION 02 · GEOTEC JOURNAL CLUB</div>
+<div class="closing-lead">There’s no such sentence at all.</div>
+<div class="closing-thanks">Thank you. 😅</div>
+<div class="cover-bar"></div>
+
+<div class="info-card-light">
+<svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+<path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+</svg>
+<div>
+<div class="info-label">Paper discussed</div>
+<div class="info-value">Liu, Deliu, &amp; Chakraborty (2023)</div>
+<div class="info-sub">American Journal of Public Health, 113(1), 60–69</div>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+(function () {
+  const PARTS = [
+    { key: "agenda", label: "Agenda" },
+    { key: "primer", label: "Primer" },
+    { key: "block1", label: "1. Scientific Contribution" },
+    { key: "block2", label: "2. mHealth / JITAI / MRT" },
+    { key: "block3", label: "3. Writing Style" }
+  ];
+
+  function buildNav() {
+    let nav = document.getElementById("jc-part-nav");
+    if (nav) return nav;
+    nav = document.createElement("div");
+    nav.id = "jc-part-nav";
+    nav.innerHTML = PARTS.map(function (p, idx) {
+      const sep = idx > 0 ? '<span class="jc-sep">›</span>' : "";
+      return sep + '<span class="jc-step" data-step="' + p.key + '"><span class="jc-dot"></span>' + p.label + "</span>";
+    }).join("");
+    document.body.appendChild(nav);
+    return nav;
+  }
+
+  function updateNav(slide) {
+    const nav = buildNav();
+    const part = slide && slide.getAttribute("data-part");
+    if (!part) {
+      nav.classList.remove("visible");
+      return;
+    }
+    const activeIdx = PARTS.findIndex(function (p) { return p.key === part; });
+    nav.classList.add("visible");
+    nav.querySelectorAll(".jc-step").forEach(function (el, idx) {
+      el.classList.toggle("active", idx === activeIdx);
+      el.classList.toggle("done", idx < activeIdx);
+    });
+  }
+
+  function init() {
+    if (typeof Reveal !== "undefined") {
+      Reveal.on("ready", function (e) { updateNav(e.currentSlide); });
+      Reveal.on("slidechanged", function (e) { updateNav(e.currentSlide); });
+      if (typeof Reveal.getCurrentSlide === "function") {
+        updateNav(Reveal.getCurrentSlide());
+      }
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+
+::: {.notes}
+Final punchline & wrap-up! Open the floor for any last comments or questions.
+:::
