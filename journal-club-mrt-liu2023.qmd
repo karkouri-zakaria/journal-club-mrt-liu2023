@@ -98,7 +98,7 @@ Introduce today's paper: Liu, Deliu, & Chakraborty (2023), *American Journal of 
 <div>
 <div class="session-pill">SESSION 02 · OBJECTIVE</div>
 <div class="funny-card">
-<div class="objective-text" style="font-size: 1.32em; font-weight: 600;">The objective of today’s session is to determine whether you have read the paper carefully or not?</div>
+<div class="objective-text" style="font-size: 1.32em; font-weight: 600;">The objective of today’s session is to determine whether you have read the paper carefully.</div>
 </div>
 <div class="cover-bar" style="margin-top: 22px; margin-bottom: 0;"></div>
 </div>
