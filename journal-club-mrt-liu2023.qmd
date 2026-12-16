@@ -74,7 +74,7 @@ Welcome to GEOTEC Journal Club Session 02 (Dec 17, 2026, 11:00–12:15). Facilit
 
 <div class="opener-willsmith">
 <div style="text-align: center;">
-  <img src="assets/meme_willsmith.png" style="max-height: 460px; margin-top: 120px;" alt="Presenting today's paper">
+  <img src="assets/meme_willsmith.png" style="max-height: 560px; margin-top: 60px;" alt="Presenting today's paper">
 </div>
 <div>
   <img src="assets/paper_page1.jpg" class="paper-frame" alt="Liu et al. 2023 page 1">
@@ -93,7 +93,7 @@ Introduce today's paper: Liu, Deliu, & Chakraborty (2023), *American Journal of 
 
 <div class="opener-kid">
 <div style="text-align: center; align-self: end;">
-<img src="assets/meme_skeptical_kid.png" style="max-height: 480px; display: block; margin: 0 auto; border-radius: 12px;" alt="Skeptical kid">
+<img src="assets/meme_skeptical_kid.png" style="max-height: 580px; display: block; margin: 0 auto; border-radius: 12px;" alt="Skeptical kid">
 </div>
 <div>
 <div class="session-pill">SESSION 02 · OBJECTIVE</div>
@@ -138,7 +138,7 @@ Look for the following statement in the paper you have 67 sec.
 <button id="jc-timer-btn" class="timer-play-btn" onclick="jcToggleTimer()">▶ Start</button>
 </div>
 
-<img src="assets/meme_pokerface.png" style="width: 240px; height: 240px; object-fit: contain;" alt="Waiting face">
+<img src="assets/meme_pokerface.png" style="width: 310px; height: 310px; object-fit: contain;" alt="Waiting face">
 </div>
 </div>
 
@@ -214,51 +214,74 @@ Click Start to run the live 67-second countdown! Let people scramble through the
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 <div style="text-align: center;">
-<img src="assets/meme_risitas.png" style="height: 360px; border-radius: 12px;" alt="Laughing">
+<img src="assets/meme_risitas.png" style="height: 500px; border-radius: 12px;" alt="Laughing">
 </div>
 </div>
 
 ::: {.notes}
-⏱️ 11:03–11:04 (30 sec) | Quick laugh, then transition to Agenda.
+⏱️ 11:03–11:04 (30 sec) | Quick laugh, then transition to "Let's get started."
 
-Punchline — now move cleanly into the real Session 02 agenda and evidence-backed discussion.
+Punchline — pause for the laugh before advancing.
 :::
 
 ---
 
-## Session 02 · Liu et al. (2023) <span class="section-pill">Agenda</span> {data-part="agenda"}
+## {.opener-clean data-state="hide-chrome"}
 
-<div class="block-card">
-<p style="font-size: 0.94em; font-weight: 700; color: var(--geo-dark); margin-bottom: 6px;">
-Microrandomized Trials: Developing Just-in-Time Adaptive Interventions for Better Public Health
-</p>
-<p style="font-size: 0.78em; color: var(--geo-muted);">
-<strong>Paper:</strong> Liu, X., Deliu, N., &amp; Chakraborty, B. (2023). <em>American Journal of Public Health</em>, 113(1), 60–69.<br>
-<strong>Session:</strong> 02 &nbsp;|&nbsp; <strong>Date:</strong> December 17, 2026 (11:00–12:15) &nbsp;|&nbsp; <strong>Facilitator:</strong> Zakaria Karkouri &nbsp;|&nbsp; <strong>Note-taker:</strong> Carlos Granell
-</p>
+<div class="opener-jk">
+<div style="padding-left: 24px;">
+<div class="session-pill">SESSION 02 · GEOTEC JOURNAL CLUB</div>
+<div class="jk-text" style="text-align: left; font-size: 2.35em; margin-bottom: 18px;">Let’s get started.</div>
+<div class="cover-bar" style="margin-bottom: 0;"></div>
+</div>
+<div style="text-align: center;">
+<img src="assets/meme_jay.png" style="height: 520px; max-height: 540px; border-radius: 12px;" alt="Let's get started">
+</div>
 </div>
 
-<p style="font-size: 0.86em; margin: 14px 0 6px 0;">
-<strong>Agenda:</strong> Walk through the GEOTEC Journal Club guiding questions across three sections:
+::: {.notes}
+⏱️ 11:04–11:04 (10 sec) | Clean reset into the real Session 02 agenda.
+:::
+
+---
+
+## Session 02 · Agenda <span class="section-pill">Agenda</span> {data-part="agenda"}
+
+<div class="block-card" style="margin-bottom: 16px;">
+<p style="font-size: 0.88em; color: var(--geo-dark); margin: 0;">
+<strong>Paper:</strong> Liu, Deliu, &amp; Chakraborty (2023), <em>AJPH</em> 113(1), 60–69 &nbsp;·&nbsp; <strong>Format:</strong> 2-slide primer, then 3 discussion blocks
 </p>
+</div>
 
 <div class="agenda-grid">
 <div class="agenda-card">
   <div class="agenda-num">Section 1</div>
   <div class="agenda-title">Scientific Contribution</div>
-  <div class="agenda-desc">Question &amp; novelty, case-study data &amp; review scope, methods &amp; hidden assumptions, evidence vs. conclusions, reproducibility, and GEOTEC / SyMptOMS use.</div>
+  <ul class="clean-list" style="font-size: 0.78em; margin-top: 10px;">
+    <li>Question &amp; novelty</li>
+    <li>Methods &amp; evidence</li>
+    <li>Reproducibility &amp; GEOTEC fit</li>
+  </ul>
 </div>
 
 <div class="agenda-card">
   <div class="agenda-num">Section 2</div>
-  <div class="agenda-title">mHealth / JITAI / MRT Checks</div>
-  <div class="agenda-desc">Context, sensors &amp; availability, outcomes &amp; causality, classical vs. adaptive trade-offs, missingness &amp; burden, and equity &amp; generalisation.</div>
+  <div class="agenda-title">mHealth / JITAI / MRT</div>
+  <ul class="clean-list" style="font-size: 0.78em; margin-top: 10px;">
+    <li>Context &amp; sensors</li>
+    <li>Classical vs. RL-adaptive</li>
+    <li>Burden, missingness &amp; equity</li>
+  </ul>
 </div>
 
 <div class="agenda-card">
   <div class="agenda-num">Section 3</div>
   <div class="agenda-title">Writing Style</div>
-  <div class="agenda-desc">Framing &amp; repetition, methods clarity &amp; jargon, visual mismatches, honesty on limitations, and what to borrow vs. avoid.</div>
+  <ul class="clean-list" style="font-size: 0.78em; margin-top: 10px;">
+    <li>Clarity &amp; jargon</li>
+    <li>Visuals &amp; limitations</li>
+    <li>What to borrow vs. avoid</li>
+  </ul>
 </div>
 </div>
 
@@ -270,16 +293,30 @@ Overview of the session metadata and the three GEOTEC Journal Club guiding secti
 
 ---
 
-## Quick Primer (1/4) — Paper Format, Journal & Audience <span class="section-pill">Primer</span> {data-part="primer"}
+## Quick Primer (1/2) — Paper Format, Journal & Audience <span class="section-pill">Primer</span> {data-part="primer"}
 
 ::: {.columns}
 ::: {.column width="54%"}
 <div class="block-card">
 <h3>Why is this paper laid out in 3 columns?</h3>
 <ul class="clean-list">
-<li><strong>3-column journal layout:</strong> Short, scannable columns paired with zero equations, two boxed summaries (Boxes 1–2), and two flow schematics (Figures 1–2) make it read more like an accessible brief than a dense math article.</li>
-<li><strong>Nature of the paper:</strong> Published as a peer-reviewed <strong>Analytic Essay</strong> (p. 60 footer) within an <em>AJPH</em> themed series — meant to introduce and translate a method, not report new empirical trial results.</li>
-<li><strong>Journal &amp; target audience:</strong> Published in the <em>American Journal of Public Health (AJPH)</em> targeting <strong>applied public &amp; mental health readers</strong> (both main case studies address depression/anxiety, pp. 61–62) who are unfamiliar with MRT concepts and statistical analysis (p. 60).</li>
+<li><strong>3-column accessible brief</strong> (vs. dense math article):
+  <ul>
+  <li>Short, scannable columns with <strong>zero equations</strong></li>
+  <li><strong>Boxes 1–2</strong> (summaries) + <strong>Figures 1–2</strong> (flow schematics)</li>
+  </ul>
+</li>
+<li><strong>Paper type:</strong> Peer-reviewed <strong>Analytic Essay</strong> (p. 60 footer) in an <em>AJPH</em> themed series
+  <ul>
+  <li>Introduces and translates a method — not new empirical trial results</li>
+  </ul>
+</li>
+<li><strong>Journal &amp; audience:</strong> <em>American Journal of Public Health (AJPH)</em>
+  <ul>
+  <li>Applied public &amp; mental health readers unfamiliar with MRT concepts and analysis (p. 60)</li>
+  <li>Both main case studies address depression/anxiety (pp. 61–62)</li>
+  </ul>
+</li>
 </ul>
 </div>
 :::
@@ -291,21 +328,36 @@ Overview of the session metadata and the three GEOTEC Journal Club guiding secti
 :::
 
 ::: {.notes}
-⏱️ 11:05–11:07 (2 min) | Primer 1/4: 3-column AJPH Analytic Essay format & audience.
+⏱️ 11:05–11:07 (2 min) | Primer 1/2: 3-column AJPH Analytic Essay format & audience.
 
 Explain why the 3-column layout matters for our critique: AJPH Analytic Essays are intentionally concise, equation-free, and aimed at applied public & mental health researchers — which explains both why the high-level intuition is approachable and why some statistical details got compressed.
 :::
 
 ---
 
-## Quick Primer (2/4) — JITAI, MRT & Adaptive Variants <span class="section-pill">Primer</span> {data-part="primer"}
+## Quick Primer (2/2) — JITAI, MRT & Adaptive Variants <span class="section-pill">Primer</span> {data-part="primer"}
 
 ::: {.columns}
 ::: {.column width="46%"}
 <ul class="clean-list">
-<li><strong>JITAI (the intervention):</strong> Adapts <em>when</em> and <em>what</em> support to deliver based on a user's changing state and context, built from <strong>6 components</strong> (decision points, tailoring variables, intervention options, decision rules, proximal &amp; distal outcomes).</li>
-<li><strong>MRT (the experiment):</strong> Serially randomizes each participant across many decision points to learn what works, for whom, and when.</li>
-<li><strong>Classical vs. Outcome-Adaptive MRT:</strong> Classical MRTs use fixed or burden-constrained probabilities and analyze offline; outcome-adaptive MRTs update probabilities online via reinforcement learning (RL).</li>
+<li><strong>JITAI (the intervention):</strong>
+  <ul>
+  <li>Adapts <em>when</em> and <em>what</em> support to deliver based on changing state and context</li>
+  <li><strong>6 components:</strong> decision points, tailoring variables, intervention options, decision rules, proximal &amp; distal outcomes</li>
+  </ul>
+</li>
+<li><strong>MRT (the experiment):</strong>
+  <ul>
+  <li>Serially randomizes each participant across many decision points</li>
+  <li>Learns <em>what</em> works, <em>for whom</em>, and <em>when</em></li>
+  </ul>
+</li>
+<li><strong>Classical vs. Outcome-Adaptive MRT:</strong>
+  <ul>
+  <li><strong>Classical:</strong> Fixed or burden-constrained probabilities; analyzed offline</li>
+  <li><strong>Outcome-adaptive:</strong> Updates probabilities online via reinforcement learning (RL)</li>
+  </ul>
+</li>
 </ul>
 :::
 
@@ -319,43 +371,25 @@ Explain why the 3-column layout matters for our critique: AJPH Analytic Essays a
 :::
 
 ::: {.notes}
-⏱️ 11:07–11:09 (2 min) | Primer 2/4: Shared JITAI / MRT / Classical vs. Adaptive vocabulary.
+⏱️ 11:07–11:09 (2 min) | Primer 2/2: Shared JITAI / MRT / Classical vs. Adaptive vocabulary.
 
 Shared vocabulary refresher backed directly by Box 1 (p. 61) and the classical vs. outcome-adaptive split on p. 64.
 :::
 
 ---
 
-## Quick Primer (3/4) — Case Study 1: StayWell at Home <span class="section-pill">Primer</span> {data-part="primer"}
+## {.geotec-cover data-part="block1"}
 
-<div class="block-card" style="margin-bottom: 10px;">
-<p style="font-size: 0.82em;"><strong>StayWell at Home (pp. 61–62):</strong> 60-day <strong>classical MRT</strong> using uniform daily text messages (coping skills vs. behavioral activation across 3 daily timeframes) to help adults manage depression and anxiety during COVID-19.</p>
+<div class="cover-shell">
+<div><span class="session-pill">SECTION 1 OF 3</span></div>
+<div class="cover-kicker">PART 1</div>
+<div class="cover-title" style="font-size: 2.6em;">Scientific Contribution</div>
+<div class="cover-paper-sub">Research question, novelty, case-study evidence, methods, reproducibility, and GEOTEC / SyMptOMS fit.</div>
+<div class="cover-bar"></div>
 </div>
 
-![](assets/fig1_clean.png){.paper-shot style="max-height: 455px;"}
-<div class="shot-cap">Figure 1 (p. 62): Full StayWell at Home MRT schematic.</div>
-
 ::: {.notes}
-⏱️ 11:09–11:10 (1.5 min) | Primer 3/4: StayWell at Home overview (click figure to zoom if needed).
-
-Give Figure 1 full-slide visibility so everyone can actually read every box clearly before we critique it!
-:::
-
----
-
-## Quick Primer (4/4) — Case Study 2: DIAMANTE <span class="section-pill">Primer</span> {data-part="primer"}
-
-<div class="block-card" style="margin-bottom: 10px;">
-<p style="font-size: 0.82em;"><strong>DIAMANTE (pp. 62–63):</strong> 6-month <strong>3-arm RCT</strong> with embedded classical (uniform random) and <strong>RL-adaptive</strong> (Thompson sampling) MRTs targeting comorbid diabetes and depression via daily step counts.</p>
-</div>
-
-![](assets/fig2_clean.png){.paper-shot style="max-height: 465px;"}
-<div class="shot-cap">Figure 2 (p. 63): Full DIAMANTE MRT schematic.</div>
-
-::: {.notes}
-⏱️ 11:10–11:12 (1.5 min) | Primer 4/4: DIAMANTE overview (click figure to zoom if needed).
-
-Give Figure 2 full-slide visibility so the macro 3-arm RCT + embedded MRT structure is immediately clear.
+Section 1 divider — transition into the 7 Scientific Contribution questions.
 :::
 
 ---
@@ -364,7 +398,7 @@ Give Figure 2 full-slide visibility so the macro 3-arm RCT + embedded MRT struct
 
 <div class="q-shell">
 <div class="session-pill">Section 1 · Scientific Contribution · 1/7</div>
-<div class="q-text">What is the research question, and why does it matter?</div>
+<div class="q-text">What are they asking, and why does it matter?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -413,7 +447,7 @@ Clear framing of the research question and motivation, verified directly against
 
 <div class="q-shell">
 <div class="session-pill">Section 1 · Scientific Contribution · 2/7</div>
-<div class="q-text">What is the claimed contribution, and is it new relative to prior work?</div>
+<div class="q-text">What is the contribution — is anything actually new?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -460,7 +494,7 @@ Both claims on this slide have direct proof: the foundational literature dates (
 
 <div class="q-shell">
 <div class="session-pill">Section 1 · Scientific Contribution · 3/7</div>
-<div class="q-text">Is the case-study evidence appropriate? How was it collected or selected?</div>
+<div class="q-text">Why these two case studies, and are they enough?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -513,7 +547,7 @@ This splits the old dense Data & Methods slide cleanly into TWO focused slides! 
 
 <div class="q-shell">
 <div class="session-pill">Section 1 · Scientific Contribution · 4/7</div>
-<div class="q-text">Are the statistical methods sound, and what assumptions are hidden?</div>
+<div class="q-text">Are the stats sound, or are assumptions hidden?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -576,7 +610,7 @@ Second half of the old Slide 9/17 — now crystal clear! Every single statistica
 
 <div class="q-shell">
 <div class="session-pill">Section 1 · Scientific Contribution · 5/7</div>
-<div class="q-text">Do the results and cited evidence support the conclusions?</div>
+<div class="q-text">Does the evidence actually back up the conclusions?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -634,7 +668,7 @@ Both effectiveness claims side by side with their actual reference entries on p.
 
 <div class="q-shell">
 <div class="session-pill">Section 1 · Scientific Contribution · 6/7</div>
-<div class="q-text">What is reproducible? Are code, software, and data available?</div>
+<div class="q-text">Could we reproduce this? Where are code and data?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -683,7 +717,7 @@ Gives Box 2 full room so colleagues can see the exact Shiny apps, GitHub repos, 
 
 <div class="q-shell">
 <div class="session-pill">Section 1 · Scientific Contribution · 7/7</div>
-<div class="q-text">What would we do differently, and how could we use this in GEOTEC / SyMptOMS?</div>
+<div class="q-text">How could we use this in GEOTEC / SyMptOMS?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -733,11 +767,27 @@ Connects the critique directly to actionable tools for GEOTEC / SyMptOMS!
 
 ---
 
+## {.geotec-cover data-part="block2"}
+
+<div class="cover-shell">
+<div><span class="session-pill">SECTION 2 OF 3</span></div>
+<div class="cover-kicker">PART 2</div>
+<div class="cover-title" style="font-size: 2.6em;">mHealth, JITAI &amp; MRT Checks</div>
+<div class="cover-paper-sub">Context &amp; availability, causal outcomes, classical vs. RL-adaptive trade-offs, burden, and equity.</div>
+<div class="cover-bar"></div>
+</div>
+
+::: {.notes}
+Section 2 divider — transition into the 5 mHealth / JITAI / MRT checks.
+:::
+
+---
+
 ## {.question-slide data-part="block2"}
 
 <div class="q-shell">
 <div class="session-pill">Section 2 · mHealth / JITAI / MRT Checks · 1/5</div>
-<div class="q-text">How well do the case studies handle context, timing, and participant availability?</div>
+<div class="q-text">Do the case studies capture real-time context and availability?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -794,7 +844,7 @@ All three Context & Timing points have dedicated visual proof straight from pp. 
 
 <div class="q-shell">
 <div class="session-pill">Section 2 · mHealth / JITAI / MRT Checks · 2/5</div>
-<div class="q-text">How does the paper distinguish outcomes and motivate causal modeling in MRTs?</div>
+<div class="q-text">How do proximal outcomes and causal models fit together?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -850,7 +900,7 @@ A fair, balanced credit slide — showing the exact passages where the paper nai
 
 <div class="q-shell">
 <div class="session-pill">Section 2 · mHealth / JITAI / MRT Checks · 3/5</div>
-<div class="q-text">How fairly does the paper weigh classical vs. outcome-adaptive MRT trade-offs?</div>
+<div class="q-text">Classical vs. adaptive MRTs: is the comparison fair?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -903,7 +953,7 @@ Now every single claim on Trade-offs has big, crisp screenshots — including th
 
 <div class="q-shell">
 <div class="session-pill">Section 2 · mHealth / JITAI / MRT Checks · 4/5</div>
-<div class="q-text">How well does the paper address variable selection, burden, and missing data?</div>
+<div class="q-text">How well does it handle burden and missing data?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -955,7 +1005,7 @@ Giving Missingness & Burden its own slide makes both p. 67 excerpts large and un
 
 <div class="q-shell">
 <div class="session-pill">Section 2 · mHealth / JITAI / MRT Checks · 5/5</div>
-<div class="q-text">How convincing are the paper’s claims on health equity and generalisation?</div>
+<div class="q-text">Do the health equity claims actually hold up?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -1004,11 +1054,27 @@ All three equity & transferability points backed by direct screenshots from pp. 
 
 ---
 
+## {.geotec-cover data-part="block3"}
+
+<div class="cover-shell">
+<div><span class="session-pill">SECTION 3 OF 3</span></div>
+<div class="cover-kicker">PART 3</div>
+<div class="cover-title" style="font-size: 2.6em;">Writing Style</div>
+<div class="cover-paper-sub">Framing &amp; repetition, methods clarity, visual mismatches, honesty on limitations, and takeaways.</div>
+<div class="cover-bar"></div>
+</div>
+
+::: {.notes}
+Section 3 divider — transition into the 6 Writing Style checks.
+:::
+
+---
+
 ## {.question-slide data-part="block3"}
 
 <div class="q-shell">
 <div class="session-pill">Section 3 · Writing Style · 1/6</div>
-<div class="q-text">Do the title, abstract, and introduction frame the contribution clearly without unnecessary repetition?</div>
+<div class="q-text">Do the title, abstract, and intro repeat themselves?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -1064,7 +1130,7 @@ Visual proof of all three consecutive JITAI definitions across pp. 60–61 plus 
 
 <div class="q-shell">
 <div class="session-pill">Section 3 · Writing Style · 2/6</div>
-<div class="q-text">Can you follow the methods well enough to apply or replicate them?</div>
+<div class="q-text">Could you actually apply the methods from this text?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -1115,7 +1181,7 @@ Everything in Methods Clarity is visually verified on pp. 66–67 without shrink
 
 <div class="q-shell">
 <div class="session-pill">Section 3 · Writing Style · 3/6</div>
-<div class="q-text">Are Box 1 and Figure 1 consistent with the main text?</div>
+<div class="q-text">Do Box 1 and Figure 1 match the text?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -1166,7 +1232,7 @@ Splitting the 4 visual mismatches across 2 slides keeps Box 1, p. 61 text, and F
 
 <div class="q-shell">
 <div class="session-pill">Section 3 · Writing Style · 4/6</div>
-<div class="q-text">Are Figure 2 and Box 2 consistent with the main text?</div>
+<div class="q-text">Do Figure 2 and Box 2 match the text?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -1217,7 +1283,7 @@ Second pair of visual mismatches — both crystal clear and immediately verifiab
 
 <div class="q-shell">
 <div class="session-pill">Section 3 · Writing Style · 5/6</div>
-<div class="q-text">Are the paper’s limitations stated honestly and consistently across sections?</div>
+<div class="q-text">Are the limitations stated clearly and honestly?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -1269,7 +1335,7 @@ Shows both sides fairly: candid on ordinal/count/variable-selection/missingness 
 
 <div class="q-shell">
 <div class="session-pill">Section 3 · Writing Style · 6/6</div>
-<div class="q-text">What should we borrow — and what should we avoid — in our own papers?</div>
+<div class="q-text">What should we borrow or avoid in our papers?</div>
 <div class="cover-bar" style="margin-bottom: 0;"></div>
 </div>
 
@@ -1329,7 +1395,7 @@ Final actionable takeaways for our GEOTEC manuscripts and peer reviews!
 
 <div class="end-finally-grid" style="height: 610px;">
 <div style="text-align: center;">
-<img src="assets/meme_disappointed_cricket%20.png" style="max-height: 470px; display: block; margin: 0 auto;" alt="Disappointed fan">
+<img src="assets/meme_disappointed_cricket%20.png" style="max-height: 570px; display: block; margin: 0 auto;" alt="Disappointed fan">
 </div>
 <div>
 <div class="session-pill">QUIZ N° 1 · CALLBACK</div>
@@ -1368,7 +1434,7 @@ Dramatic pause before the final punchline!
 
 <div class="closing-grid">
 <div style="text-align: center;">
-<img src="assets/meme_doggy.png" style="max-height: 430px; display: block; margin: 0 auto;" alt="Smug doggy">
+<img src="assets/meme_doggy.png" style="max-height: 550px; display: block; margin: 0 auto;" alt="Smug doggy">
 </div>
 
 <div>
@@ -1386,6 +1452,17 @@ Dramatic pause before the final punchline!
 <div class="info-label">Paper discussed</div>
 <div class="info-value">Liu, Deliu, &amp; Chakraborty (2023)</div>
 <div class="info-sub">American Journal of Public Health, 113(1), 60–69</div>
+</div>
+</div>
+
+<div class="info-card-light" style="margin-top: 12px;">
+<svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+<circle cx="12" cy="7" r="4"></circle>
+</svg>
+<div>
+<div class="info-value">Facilitator: Zakaria Karkouri</div>
+<div class="info-sub">Note-taker: Carlos Granell</div>
 </div>
 </div>
 </div>
