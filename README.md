@@ -12,7 +12,6 @@ Interactive Quarto Reveal.js presentation discussing:
 
 ```bash
 quarto render journal-club-mrt-liu2023.qmd
-cp journal-club-mrt-liu2023.html index.html
 ```
 
-Press **`S`** during the presentation to open Speaker Notes and **`O`** for Slide Overview.
+This outputs directly to `index.html` for GitHub Pages. Press **`S`** during the presentation to open Speaker Notes and **`O`** for Slide Overview.
