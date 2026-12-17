@@ -156,6 +156,17 @@ Look for the following statement in the paper you have 67 sec.
     el.style.color = seconds === 0 ? "#F87171" : "#E8EAED";
   }
 
+  function tick() {
+    seconds = Math.max(0, seconds - 1);
+    render();
+    if (seconds === 0) {
+      clearInterval(intervalId);
+      intervalId = null;
+      const btn = document.getElementById("jc-timer-btn");
+      if (btn) btn.textContent = "▶ Restart";
+    }
+  }
+
   window.jcToggleTimer = function () {
     const btn = document.getElementById("jc-timer-btn");
     if (intervalId) {
@@ -169,15 +180,10 @@ Look for the following statement in the paper you have 67 sec.
       render();
     }
     btn.textContent = "⏸ Pause";
-    intervalId = setInterval(function () {
-      seconds = Math.max(0, seconds - 1);
-      render();
-      if (seconds === 0) {
-        clearInterval(intervalId);
-        intervalId = null;
-        btn.textContent = "▶ Restart";
-      }
-    }, 1000);
+    tick();
+    if (seconds > 0) {
+      intervalId = setInterval(tick, 1000);
+    }
   };
 
   window.jcAddTime = function (delta) {
@@ -294,49 +300,7 @@ Overview of the session metadata and the three GEOTEC Journal Club guiding secti
 
 ---
 
-## Quick Primer (1/2) — Paper Format, Journal & Audience <span class="section-pill">Primer</span> {data-part="primer"}
-
-::: {.columns}
-::: {.column width="54%"}
-<div class="block-card">
-<h3>Why is this paper laid out in 3 columns?</h3>
-<ul class="clean-list">
-<li><strong>3-column accessible brief</strong> (vs. dense math article):
-  <ul>
-  <li>Short, scannable columns with <strong>zero equations</strong></li>
-  <li><strong>Boxes 1–2</strong> (summaries) + <strong>Figures 1–2</strong> (flow schematics)</li>
-  </ul>
-</li>
-<li><strong>Paper type:</strong> Peer-reviewed <strong>Analytic Essay</strong> (p. 60 footer) in an <em>AJPH</em> themed series
-  <ul>
-  <li>Introduces and translates a method — not new empirical trial results</li>
-  </ul>
-</li>
-<li><strong>Journal &amp; audience:</strong> <em>American Journal of Public Health (AJPH)</em>
-  <ul>
-  <li>Applied public &amp; mental health readers unfamiliar with MRT concepts and analysis (p. 60)</li>
-  <li>Both main case studies address depression/anxiety (pp. 61–62)</li>
-  </ul>
-</li>
-</ul>
-</div>
-:::
-
-::: {.column width="46%"}
-![](assets/shots/shot_p60_3col_format.png){.paper-shot style="max-height: 500px;"}
-<div class="shot-cap">p. 60: <em>AJPH</em> header, 3-column essay layout, and "Analytic Essay" classification.</div>
-:::
-:::
-
-::: {.notes}
-⏱️ 11:05–11:07 (2 min) | Primer 1/2: 3-column AJPH Analytic Essay format & audience.
-
-Explain why the 3-column layout matters for our critique: AJPH Analytic Essays are intentionally concise, equation-free, and aimed at applied public & mental health researchers — which explains both why the high-level intuition is approachable and why some statistical details got compressed.
-:::
-
----
-
-## Quick Primer (2/2) — JITAI, MRT & Adaptive Variants <span class="section-pill">Primer</span> {data-part="primer"}
+## Quick Primer (1/2) — JITAI, MRT & Adaptive Variants <span class="section-pill">Primer</span> {data-part="primer"}
 
 ::: {.columns}
 ::: {.column width="46%"}
@@ -372,9 +336,51 @@ Explain why the 3-column layout matters for our critique: AJPH Analytic Essays a
 :::
 
 ::: {.notes}
-⏱️ 11:07–11:09 (2 min) | Primer 2/2: Shared JITAI / MRT / Classical vs. Adaptive vocabulary.
+⏱️ 11:05–11:07 (2 min) | Primer 1/2: Shared JITAI / MRT / Classical vs. Adaptive vocabulary.
 
 Shared vocabulary refresher backed directly by Box 1 (p. 61) and the classical vs. outcome-adaptive split on p. 64.
+:::
+
+---
+
+## Quick Primer (2/2) — Paper Format, Journal & Audience <span class="section-pill">Primer</span> {data-part="primer"}
+
+::: {.columns}
+::: {.column width="54%"}
+<div class="block-card">
+<h3>Why is this paper laid out in 3 columns?</h3>
+<ul class="clean-list">
+<li><strong>3-column accessible brief</strong> (vs. dense math article):
+  <ul>
+  <li>Short, scannable columns with <strong>zero equations</strong></li>
+  <li><strong>Boxes 1–2</strong> (summaries) + <strong>Figures 1–2</strong> (flow schematics)</li>
+  </ul>
+</li>
+<li><strong>Paper type:</strong> Peer-reviewed <strong>Analytic Essay</strong> (p. 60 footer) in an <em>AJPH</em> themed series
+  <ul>
+  <li>Introduces and translates a method — not new empirical trial results</li>
+  </ul>
+</li>
+<li><strong>Journal &amp; audience:</strong> <em>American Journal of Public Health (AJPH)</em>
+  <ul>
+  <li>Applied public &amp; mental health readers unfamiliar with MRT concepts and analysis (p. 60)</li>
+  <li>Both main case studies address depression/anxiety (pp. 61–62)</li>
+  </ul>
+</li>
+</ul>
+</div>
+:::
+
+::: {.column width="46%"}
+![](assets/shots/shot_p60_3col_format.png){.paper-shot style="max-height: 500px;"}
+<div class="shot-cap">p. 60: <em>AJPH</em> header, 3-column essay layout, and "Analytic Essay" classification.</div>
+:::
+:::
+
+::: {.notes}
+⏱️ 11:07–11:09 (2 min) | Primer 2/2: 3-column AJPH Analytic Essay format & audience.
+
+Explain why the 3-column layout matters for our critique: AJPH Analytic Essays are intentionally concise, equation-free, and aimed at applied public & mental health researchers — which explains both why the high-level intuition is approachable and why some statistical details got compressed.
 :::
 
 ---
