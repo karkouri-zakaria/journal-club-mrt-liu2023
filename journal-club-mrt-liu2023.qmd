@@ -250,7 +250,7 @@ Punchline — pause for the laugh before advancing.
 
 <div class="block-card" style="margin-bottom: 16px;">
 <p style="font-size: 0.88em; color: var(--geo-dark); margin: 0;">
-<strong>Paper:</strong> Liu, Deliu, &amp; Chakraborty (2023), <em>AJPH</em> 113(1), 60–69 &nbsp;·&nbsp; <strong>Format:</strong> 2-slide primer, then 3 discussion blocks
+<strong>Paper:</strong> Liu, Deliu, &amp; Chakraborty (2023), <em>AJPH</em> 113(1), 60–69 &nbsp;·&nbsp; <strong>Format:</strong> a primer, and 3 discussion sections
 </p>
 </div>
 
